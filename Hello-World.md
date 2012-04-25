@@ -6,7 +6,7 @@
 #include <mruby.h>
 #include <mruby/proc.h>
 #include <mruby/data.h>
-/ * to be replaced by #include <mruby/compile.h> */
+// to be eventually replaced by #include <mruby/compile.h>
 #include <compile.h>
 
 int main(void)
