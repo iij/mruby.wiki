@@ -5,3 +5,4 @@
 ## Web Interfaces
 
 * [mod_mruby](https://github.com/matsumoto-r/mod_mruby) Apache module like mod_lua
+* [MobiRuby](http://mobiruby.org/) Ruby + iOS = Super awesome!
