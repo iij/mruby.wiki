@@ -15,3 +15,8 @@ mruby can run Ruby code in 'interpreter mode' or 'compile and execute it on a vi
 
 This achievement was sponsored by the Regional Innovation Creation R&D Programs of
 the Ministry of Economy, Trade and Industry of Japan.
+
+## Getting started
+
+* Read this [mruby introduction blog post](http://matt.aimonetti.net/posts/2012/04/25/getting-started-with-mruby/).
+* See the [Hello World example](https://github.com/mruby/mruby/wiki/Hello-World).
