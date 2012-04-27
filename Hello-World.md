@@ -26,3 +26,5 @@ int main(void)
   return 0;
 }
 ```
+
+For more information on [getting started](http://matt.aimonetti.net/posts/2012/04/25/getting-started-with-mruby/), you can read this [introduction blog post](http://matt.aimonetti.net/posts/2012/04/25/getting-started-with-mruby/).
