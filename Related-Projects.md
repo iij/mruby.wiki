@@ -9,7 +9,7 @@
 * [mrb-http](https://github.com/mattn/mruby-http) Binding for [http-parser](https://github.com/joyent/http-parser)
 * [MobiRuby](http://mobiruby.org/) Ruby + iOS = Super awesome!
 
-## Language Binding
+## Language Bindings
 
 * [go-mruby](https://github.com/mattn/go-mruby) go-mruby make interface to embed mruby into go
 * [php-mruby](https://github.com/chobie/php-mruby) Wow, this php performs mruby!
