@@ -45,4 +45,10 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
   <td>FreeBSD 9.0-STABLE</td>
   <td>GCC 4.2.1</td>
   <td>YES</td>
+
+  <tr>
+  <td>59da9f6</td>
+  <td>FreeBSD 9.0-STABLE</td>
+  <td>Clang 3.0</td>
+  <td>YES</td>
 </table>
