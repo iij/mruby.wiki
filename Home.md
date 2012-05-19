@@ -23,4 +23,4 @@ the Ministry of Economy, Trade and Industry of Japan.
 
 ## Supported platform
 
-The list of platforms/toolchains on which mruby is **known** to compile (or not) is available [here](Supported-Platforms).
+The list of platforms/toolchains on which mruby is **known** to compile (or not) is available [here](wiki/Supported-Platforms).
