@@ -39,4 +39,10 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
   <td>Ubuntu Linux 12.04</td>
   <td>GCC 4.6.3</td>
   <td>YES</td>
+
+  <tr>
+  <td>59da9f6</td>
+  <td>FreeBSD 9.0-STABLE</td>
+  <td>GCC 4.2.1</td>
+  <td>YES</td>
 </table>
