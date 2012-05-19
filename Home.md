@@ -20,3 +20,7 @@ the Ministry of Economy, Trade and Industry of Japan.
 
 * Read this [mruby introduction blog post](http://matt.aimonetti.net/posts/2012/04/25/getting-started-with-mruby/).
 * See the [Hello World example](https://github.com/mruby/mruby/wiki/Hello-World).
+
+## Supported platform
+
+The list of platforms/toolchains on which mruby is **known** to compile (or not) is available [here](Supported-Platforms).
