@@ -1,6 +1,6 @@
 Currently, mruby compiles and runs under the platforms reported hereafter.
 
-**Note**: this is not an exhaustive list: if you find your preferred system missing in the table, add it!
+**Note**: this is not an exhaustive list: if your preferred system is missing in the table, add it!
 
 <table>
   <tr>
