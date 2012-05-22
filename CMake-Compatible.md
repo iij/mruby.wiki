@@ -1,4 +1,8 @@
-This is a list of platforms which mruby community members have verified run the new CMake generated build files:
+This is a list of platforms that mruby community members have verified run the new CMake generated build files.
+
+To use CMake with mruby, you currently need CMake 2.8.8 or greater installed and available on your `PATH`. If your distribution doesn't yet include CMake 2.8.8 in its package repositories (or you're developing on a Windows system) the CMake project provides both [source and binary cmake downloads](http://cmake.org/cmake/resources/software.html) for easy installation. The project also provides instructions for Linux, Mac OSX, UNIX & Cygwin wanting to [build from source](http://www.cmake.org/cmake/help/install.html).
+
+For example, if you're a Ubuntu user wanting to quickly install a binary archive, download `cmake-2.8.8-Linux-i386.tar.gz`, extract it into one of your favorite locations, e.g. - `/usr/local/cmake-2.8.8, /opt/cmake-2.8.8, or ~/cmake-2.8.8` and add its `bin` subdirectory to your `PATH`.
 
 ## Native Builds
 
