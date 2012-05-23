@@ -2,7 +2,7 @@ Currently the mruby project provides two convenient ways to build mruby from sou
 Makefile structure for Unix-like systems, and a CMake-based build system for users wanting
 multi-platform or cross compiling build support.
 
-## Building with the project's Makefile
+## Building with mruby's basic Makefile
 
 _in process_
 
