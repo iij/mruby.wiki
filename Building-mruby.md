@@ -27,8 +27,8 @@ enables contributors and users to focus on what they want rather than unnecessar
 
 ### Native builds
 
-_in process_
+_in process_, see this [introductory post](http://jonforums.github.com/ruby/2012/05/09/cmake-prototype-for-mruby.html) in the interm.
 
 ### Cross compiled builds
 
-_in process_
+_in process_, see this [basic cross compiling post](http://jonforums.github.com/ruby/2012/05/13/cross-compiling-mruby.html) in the interm.
