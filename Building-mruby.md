@@ -18,6 +18,13 @@ Project users benefit because they quickly get a usable build without wasting ti
 create build files tailored to the system and toolchain their most productive with. CMake
 enables contributors and users to focus on what they want rather than unnecessary ceremony.
 
+**Prerequisites:**
+* CMake 2.8.8, Bison, and a build toolchain on `PATH`
+* CMake configuration and command line builds must be performed _outside_ the project root
+  directory, e.g - the `build` subirectory. If you mistakenly ran `cmake` in the root
+  dir, delete the generated `CMakeFiles/` directory and `CMakeCache.txt` file, `cd` to
+  another dir (hint: the included `build` subdir), and run `cmake` again.
+
 ### Native builds
 
 _in process_
