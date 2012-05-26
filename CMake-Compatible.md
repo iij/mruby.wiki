@@ -14,6 +14,7 @@ For example, if you're a Ubuntu user wanting to quickly install a binary archive
 * Win7 32bit msys/mingw gcc 4.6.2 (2012-05-08)
 * Win7 32bit msys/mingw-w64 gcc 4.7.1 (2012-05-08)
 * Win7 32bit Windows SDK 7.1/nmake (2012-05-10)
+* Win7 32bit Windows SDK 7.1/MSBuild (2012-05-24)
 * Win7 32bit Microsoft Visual C++ 2010 IDE (2012-05-11)
 
 ### Linux
