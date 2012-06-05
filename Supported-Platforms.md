@@ -40,6 +40,14 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
   <td>GCC 4.6.3</td>
   <td>YES</td>
   </tr>
+
+  <tr>
+  <td>4c01f002</td>
+  <td>Archlinux</td>
+  <td>GCC 4.7.0</td>
+  <td>YES</td>
+  </tr>
+
   <tr>
   <td>59da9f6</td>
   <td>FreeBSD 9.0-STABLE</td>
