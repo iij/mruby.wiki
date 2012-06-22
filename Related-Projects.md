@@ -13,3 +13,4 @@
 
 * [go-mruby](https://github.com/mattn/go-mruby) go-mruby make interface to embed mruby into go
 * [php-mruby](https://github.com/chobie/php-mruby) Wow, this php performs mruby!
+* [mRuby](https://github.com/tokuhirom/mRuby.pm) mruby binding for perl5
