@@ -49,6 +49,13 @@ known_errors_def.cstub は ``errno2class`` の定義に使われる。
 known_errors_e2c.cstub は Errno::EXXX クラスを生成するコードに展開される。
 詳細はこれらのファイルを見ればわかるため以下略。
 
+
+## SystemCallError#errno
+
+SystemCallError のインスタンスの場合、#new で指定された errno を覚えておき、それを返す。
+Errno::EXXX クラスのインスタンスには定数 ``Errno`` が定義されているため、それを返す。
+
+
 ## mrb_sys_fail()
 
 mrb_sys_fail() は mruby プロセスが呼んだシステムコールが errno をセットして返ってきた時に
