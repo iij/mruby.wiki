@@ -6,6 +6,12 @@ String クラスのバイト列にはマスクの適用などの処理は行え�
 
  #mask のマスク表現は後回し。基本的にプレフィクス長しか使わない。
 
+# やりたいこと
+与えられた文字列が、与えられたプレフィクス長のもとで、ネットワークアドレスまたはブロードキャストアドレスであるかを判断したい。
+
+# 実装方針
+* IPAddr.pton(String) => String(バイト列) を C で実装する
+* IPAddr.new その他を .rb で実装する。そして IPAddr#addr => Array of Fixnum というアクセサを用意しておく。
 
 # 実装しないもの
 * << htons ip6_arpa ip6_int ipv4_compat ipv4_compat? ipv4_mapped ipv4_mapped? native ntohs to_i
