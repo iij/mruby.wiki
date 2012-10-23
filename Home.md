@@ -3,6 +3,7 @@
 * [[require]]
 
 * [[Tips]]
+* [[how-to-write-a-new-extension]]
 
 ## 開発のルール
 
