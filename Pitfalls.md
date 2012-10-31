@@ -19,4 +19,5 @@ C関数の中から mrb_yield を呼び、その中でオブジェクトが生�
 mruby の String は、内部表現としては char * のバイト列で保持されている。
 しかし、これらは **必ずしも一対一には対応しない**。
 NUL 文字が含まれていればもちろん、そうでなくとも RSTRING_LEN(str) が strlen(str) と異なるケースがままある。
-Ruby 文字列から C 文字列がほしい場合は 
+Ruby 文字列から C 文字列がほしい場合は mrb_str_to_cstr(mrb, str) を使うこと。
+参考: [[Tips]]
