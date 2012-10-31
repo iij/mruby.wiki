@@ -1,9 +1,4 @@
-* [[Errno]]
-* [[ipaddr]]
-* [[require]]
-
-* [[Tips]]
-* [[how-to-write-a-new-extension]]
+ページ一覧: https://github.com/iij/mruby/wiki/_pages
 
 ## 開発のルール
 
