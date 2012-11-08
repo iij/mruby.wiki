@@ -1,5 +1,5 @@
 ## 拡張モジュール
-- [[Dir]], [[Errno]], [[ipaddr]], [[pack]], [[require]]
+- [[Dir]], [[Errno]], [[ipaddr]], [[require]]
 
 ## 開発参考情報
 - [[How to write a new extension]] : 拡張モジュールの書き方
