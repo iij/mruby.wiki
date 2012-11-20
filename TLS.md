@@ -1,7 +1,9 @@
 ## TCPSocket を継承したい
 TCPSocket は IO を継承している。read, write を持っている。
+TLSSocket は TCPSocket を継承させたいが、若干無理がありそうだ。
+
 read は外部仕様は少しややこしい。
-BasicSocket#recv をプリミティブとして使って read を実装するのが良さそうだ。
+recv をプリミティブとして使って read を実装するのが良いか。
 
 OpenSSL::SSL::SSLSocket は TCPSocket を継承していない。
 
