@@ -5,7 +5,7 @@ mruby に対して、主に UNIX 環境に依存する機能を追加した fork
 
 # 拡張部分
 
- * 追加したクラス/モジュール
+ * Added Classes/Modules
    * Digest::MD5/RIPEMD160/SHA1/SHA256/SHA384/SHA512
    * Digest::HMAC: #reset 以外
    * Dir: ::[] ::chdir ::chroot ::glob ::home #path #to\_path #inspect 以外
@@ -25,11 +25,11 @@ mruby に対して、主に UNIX 環境に依存する機能を追加した fork
    * Syslog: ::open ::close ::log ::opened? ::ident ::options ::facility
    * SystemCallError
 
- * 拡張したクラス/モジュール
+ * Extended Classes/Modules
    * Array: #- #& #| #pack #uniq #uniq! #flatten #flatten!
    * Kernel: #exit #load #require #sleep #system #rand #srand
      * load, require については https://github.com/iij/mruby/wiki/require も参照してください
-     * rand, srand は、rand(3) 相当の実装です
+     * rand/srand call rand(3)/srand(3) internally
    * String: #lstrip #rstrip #strip #unpack #gsub #gsub! #sub #sub! #scan
      * Array#pack, String#unpack で利用できるテンプレート文字列は "m"(base64) 、"H"(16進文字列/上位ニブルが先)と"C"(8bit 符号なし整数) のみです。
 
@@ -66,9 +66,9 @@ $ sh all.sh       # test/posix 以下にある全てのテストを実行
 このリポジトリで追加した拡張を利用した mruby アプリケーションのサンプルを
 app ディレクトリ以下に置いています。
 
-# ライセンス
+# License
 
-オリジナル mruby と同じです。
+This software is licensed under the same license terms of the original mruby.
 
 # 謝辞
  * 正規表現リテラルの実装には、以下のレポジトリのコードを一部流用させていただきました。
