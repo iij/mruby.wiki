@@ -1,9 +1,9 @@
-# このリポジトリについて
-
+mruby 
+ 
 mruby に対して、主に UNIX 環境に依存する機能を追加した fork です。
 
 
-# 拡張部分
+# Features
 
  * Added Classes/Modules
    * Digest::MD5/RIPEMD160/SHA1/SHA256/SHA384/SHA512
@@ -41,7 +41,7 @@ http://iij.github.com/mruby/lib/ からリファレンス形式でも参照で�
 ハイライトされているクラス/メソッドが iij/mruby で利用可能なものです。
 
 
-# ブランチ
+# Branch Policy
 
  * master : mruby/mruby の master と同じです。毎日同期します。
  * iij : 主な開発ブランチです。master (=mruby/mruby) をベースに
@@ -61,7 +61,7 @@ $ sh all.sh       # test/posix 以下にある全てのテストを実行
 
  * 各種OSでのテスト結果を http://iij.github.com/mruby/report/ で公開しています
 
-# サンプルアプリケーション
+# Application Samples
 
 このリポジトリで追加した拡張を利用した mruby アプリケーションのサンプルを
 app ディレクトリ以下に置いています。
