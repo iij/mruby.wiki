@@ -4,9 +4,10 @@
 - dir > io (E_IO_ERROR だけか?)
 - env
 - errno
+- file > io
 - io
 - pack
-- process > errno
+- process
 - random
 - require
 - socket > io
