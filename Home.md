@@ -1,5 +1,6 @@
 ## 拡張モジュール
 - [[Dir]], [[Errno]], [[ipaddr]], [[require]], [[TLS]]
+- [[Dependency]]
 
 ## 開発参考情報
 - [[How to write a new extension]] : 拡張モジュールの書き方
