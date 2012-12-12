@@ -43,11 +43,9 @@ http://iij.github.com/mruby/lib/ からリファレンス形式でも参照で�
 
 # Branch Policy
 
- * master : mruby/mruby の master と同じです。毎日同期します。
- * iij : 主な開発ブランチです。master (=mruby/mruby) をベースに
-   UNIX プラットホームに依存した拡張を含みます。
- * pr-hogehoge : master から分岐した、pull-request 送信専用のブランチです。
-   ひとつの pull-request に対してひとつの pr-hogehoge ブランチを作成します。
+ * master : tracking upstream (mruby/mruby), synchronized every morning.
+ * iij : our main development branch, based on master (=mruby/mruby) and includes a lot of unix-dependent features.
+ * pr-hogehoge : branches solely to make pull-requests, based on master (not iij).  we make a pr-hogehoge branch for each pull-request we send.
 
 # 機能拡張に関連するテスト
 
