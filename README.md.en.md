@@ -44,7 +44,7 @@ http://iij.github.com/mruby/lib/ からリファレンス形式でも参照で�
 # Branch Policy
 
  * master : tracking upstream (mruby/mruby), synchronized every morning.
- * iij : our main development branch, based on master (=mruby/mruby) and includes a lot of unix-dependent features.
+ * iij : our main development branch, based on master and includes a lot of improvements we made.
  * pr-hogehoge : branches solely to make pull-requests, based on master (not iij).  we make a pr-hogehoge branch for each pull-request we send.
 
 # 機能拡張に関連するテスト
