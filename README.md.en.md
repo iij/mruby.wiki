@@ -5,6 +5,27 @@ mruby に対して、主に UNIX 環境に依存する機能を追加した fork
 
 # Features
 
+ * (another version)
+  * Improvemnets added to language core
+   * Array : ``uniq`` ``flatten`` etc.
+   * Kernel : ``require`` ``system`` ``rand``
+     * see https://github.com/iij/mruby/wiki/require (Japanese) for the details of ``require`` and ``load``
+     * ``rand``/``srand`` is a simple implementation based on rand(3) in stdlib.
+   * String : ``sub`` ``scan`` ``strip`` etc.
+
+  * Extension Modules
+   * digest : secure hash ``Digest::MD5`` ``Digest::SHA1`` ``Digest::SHA256`` ``Digest::HMAC`` and more.
+   * dir : directory manipulation ``Dir``
+   * env : environmental variable ``ENV``
+   * errno : error number for library or system call ``Errno`` ``SystemCallError`` ``Errno::Exxx``
+   * io : handling I/O and files ``File`` ``IO``
+   * ipaddr : utility about IP address ``IPAddr``
+   * pack : ``Array#pack`` ``String#unpack``
+   * process : Unix process ``Process``
+   * regex : ...
+   * socket : socket API ``TCPSocket`` ``UDPSocket`` and more.
+   * syslog : interface to syslog(3) family ``Syslog``
+
  * Added Classes/Modules
    * Digest::MD5/RIPEMD160/SHA1/SHA256/SHA384/SHA512
    * Digest::HMAC: #reset 以外
