@@ -25,10 +25,14 @@ $ rm test/example.rb
 $ touch test/dir.rb 
 (何も無いとエラーになるため空ファイルを作っておく)
 $ make clean
+(不要かもしれない)
 $ make
+$ make test
 
 $ vi include/mrbconf.h
 (DISABLE_DIR の類を削除する)
 $ vi src/init_ext.c
 (mrb_init_dir の類を削除する)
+$ rm -r src/ext/dir
+$ rm mrblib/ext/dir.rb
 ```
