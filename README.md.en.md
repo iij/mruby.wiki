@@ -73,17 +73,20 @@ http://iij.github.com/mruby/lib/ からリファレンス形式でも参照で�
  * iij : our main development branch, based on master and includes a lot of improvements we made.
  * pr-hogehoge : branches solely to make pull-requests, based on master (not iij).  we make a pr-hogehoge branch for each pull-request we send.
 
-# 機能拡張に関連するテスト
+# Tests for unix-dependent features
+
 
 UNIX 環境に依存する機能のテストコードは test/posix ディレクトリにあり、
 以下のコマンドで実行できます。
 
 ```
-$ cd test/posix   # test/posix ディレクトリへ移動
-$ sh all.sh       # test/posix 以下にある全てのテストを実行
+$ cd test/posix   # go to test/posix directory
+$ sh all.sh       # run all tests in test/posix
 ```
 
  * 各種OSでのテスト結果を http://iij.github.com/mruby/report/ で公開しています
+ * test reports are available: http://iij.github.com/mruby/report/
+   * current targets: CentOS6/i386, CentOS6/x86_64, MacOS10.?/ppc, MacOS10.?/x86_64, NetBSD5/i386, NetBSD5/amd64, OpenBSD5.1/i386, OpenBSD5.1/amd64, Ubuntu/i386, Ubuntu/x86_64
 
 # Sample Applications
 
