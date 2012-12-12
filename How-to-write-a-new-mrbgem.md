@@ -4,6 +4,7 @@ dir モジュールの例:
 ```-
 $ cp -r doc/mrbgems/c_and_ruby_extension_example mrbgems/g
 (拡張の実装が .c だけなら c_extension_example を、.rb だけなら ruby_extension_example を、.c と .rb の両方からなるなら c_and_ruby_extension_example)
+(XXX: Makefile 以外はコピーする必要もないか?)
 $ echo dir >> mrbgems/GEMS.active
 $ cd mrbgems/g
 $ mv -i c_and_ruby_extension_example dir
