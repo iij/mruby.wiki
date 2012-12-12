@@ -5,7 +5,7 @@ mruby に対して、主に UNIX 環境に依存する機能を追加した fork
 
 # Features (another version)
 
-  * Improvemnets added to language core
+  * Improvements added to language core
     * Array : ``#uniq`` ``#flatten`` etc.
     * Kernel : ``.require`` ``.system`` ``.rand``
       * see https://github.com/iij/mruby/wiki/require (Japanese) for the details of ``require`` and ``load``
