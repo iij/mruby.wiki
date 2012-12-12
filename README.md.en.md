@@ -10,7 +10,7 @@ mruby に対して、主に UNIX 環境に依存する機能を追加した fork
     * Kernel : ``.require`` ``.system`` ``.rand``
       * see https://github.com/iij/mruby/wiki/require (Japanese) for the details of ``require`` and ``load``
       * ``.rand``/``.srand`` is a simple implementation based on rand(3) in stdlib.
-    * Regexp : regular expression literals
+    * Regexp : regular expression literals, ``#sub`` ``#match`` ``$1``...``$9`` etc.
     * String : ``#sub`` ``#scan`` ``#strip`` etc.
 
   * Extension Modules
@@ -22,9 +22,12 @@ mruby に対して、主に UNIX 環境に依存する機能を追加した fork
    * ipaddr : utility about IP address ``IPAddr``
    * pack : ``Array#pack`` ``String#unpack``
    * process : Unix process ``Process``
-   * regex : ...
    * socket : socket API ``TCPSocket`` ``UDPSocket`` and more.
    * syslog : interface to syslog(3) family ``Syslog``
+
+Library reference is here: http://iij.github.com/mruby/lib/
+(classes/methods with highlight are implemented).
+
 
 # Features
 
