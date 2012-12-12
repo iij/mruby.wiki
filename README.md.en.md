@@ -59,10 +59,9 @@ $ sh all.sh       # test/posix 以下にある全てのテストを実行
 
  * 各種OSでのテスト結果を http://iij.github.com/mruby/report/ で公開しています
 
-# Application Samples
+# Sample Applications
 
-このリポジトリで追加した拡張を利用した mruby アプリケーションのサンプルを
-app ディレクトリ以下に置いています。
+There are sample applications in ``app`` directory using improvements on our repository.
 
 # License
 
