@@ -7,7 +7,7 @@
 
 dir モジュールの例:
 
-```
+```-
 $ cp -r doc/mrbgems/c_and_ruby_extension_example mrbgems/g
 $ echo dir >> mrbgems/GEMS.active
 $ cd mrbgems/g
@@ -25,7 +25,7 @@ $ rm test/example.rb
 $ touch test/dir.rb 
 (何も無いとエラーになるため空ファイルを作っておく)
 $ make clean
-(不要かもしれない)
+(GEMS.active を変更した後は clean が必要)
 $ make
 $ make test
 
