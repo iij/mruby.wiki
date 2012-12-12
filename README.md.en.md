@@ -3,15 +3,15 @@ mruby
 mruby に対して、主に UNIX 環境に依存する機能を追加した fork です。
 
 
-# Features
+# Features (another version)
 
- * (another version)
   * Improvemnets added to language core
-   * Array : ``uniq`` ``flatten`` etc.
-   * Kernel : ``require`` ``system`` ``rand``
-     * see https://github.com/iij/mruby/wiki/require (Japanese) for the details of ``require`` and ``load``
-     * ``rand``/``srand`` is a simple implementation based on rand(3) in stdlib.
-   * String : ``sub`` ``scan`` ``strip`` etc.
+    * Array : ``#uniq`` ``#flatten`` etc.
+    * Kernel : ``.require`` ``.system`` ``.rand``
+      * see https://github.com/iij/mruby/wiki/require (Japanese) for the details of ``require`` and ``load``
+      * ``.rand``/``.srand`` is a simple implementation based on rand(3) in stdlib.
+    * Regexp : regular expression literals
+    * String : ``#sub`` ``#scan`` ``#strip`` etc.
 
   * Extension Modules
    * digest : secure hash ``Digest::MD5`` ``Digest::SHA1`` ``Digest::SHA256`` ``Digest::HMAC`` and more.
@@ -25,6 +25,8 @@ mruby に対して、主に UNIX 環境に依存する機能を追加した fork
    * regex : ...
    * socket : socket API ``TCPSocket`` ``UDPSocket`` and more.
    * syslog : interface to syslog(3) family ``Syslog``
+
+# Features
 
  * Added Classes/Modules
    * Digest::MD5/RIPEMD160/SHA1/SHA256/SHA384/SHA512
