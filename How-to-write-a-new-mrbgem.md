@@ -1,14 +1,9 @@
 新しい mrbgem の追加のしかた
 
-0. サンプルを mrbgems/g の下にコピーする。拡張の実装が .c だけなら c_extension_example を、.rb だけなら ruby_extension_example を、.c と .rb の両方からなるなら c_and_ruby_extension_example をディレクトリごとコピーする。
-0. ディレクトリをリネームする。
-0. Makefile の先頭行を書き換える
-0. GEMS.active にその拡張の名前を追加する (依存関係が無い限り、ソートしておくこと)
-
 dir モジュールの例:
-
 ```-
 $ cp -r doc/mrbgems/c_and_ruby_extension_example mrbgems/g
+(拡張の実装が .c だけなら c_extension_example を、.rb だけなら ruby_extension_example を、.c と .rb の両方からなるなら c_and_ruby_extension_example)
 $ echo dir >> mrbgems/GEMS.active
 $ cd mrbgems/g
 $ mv -i c_and_ruby_extension_example dir
