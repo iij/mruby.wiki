@@ -67,6 +67,6 @@ There are sample applications in ``app`` directory using improvements on our rep
 
 This software is licensed under the same license terms of the original mruby.
 
-# 謝辞
+# Acknowledgement
  * 正規表現リテラルの実装には、以下のレポジトリのコードを一部流用させていただきました。
     * https://github.com/junjis0203/mruby
