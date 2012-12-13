@@ -2,10 +2,6 @@
 
 dir モジュールの例:
 ```-
-$ cp -r doc/mrbgems/c_and_ruby_extension_example mrbgems/g
-(拡張の実装が .c だけなら c_extension_example を、.rb だけなら ruby_extension_example を、.c と .rb の両方からなるなら c_and_ruby_extension_example)
-(XXX: Makefile 以外はコピーする必要もないか?)
-
 $ echo dir >> mrbgems/GEMS.active
 (実際にはちゃんと依存関係を考慮しつつソートしておくこと)
 $ mkdir mrbgems/g/dir
@@ -22,6 +18,7 @@ $ vi src/dir.c
 $ mkdir mrblib
 $ vi mrblib/dir.rb
 (.rb の実装を書く)
+$ mkdir test
 $ touch test/dir.rb 
 (何も無いとエラーになるため空ファイルを作っておく)
 $ make clean
