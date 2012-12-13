@@ -1,9 +1,6 @@
-mruby 
- 
-mruby に対して、主に UNIX 環境に依存する機能を追加した fork です。
+# A mruby fork implements unix-dependent features
 
-
-# Features (another version)
+## Features (another version)
 
   * Improvements added to language core
     * Array : ``#uniq`` ``#flatten`` etc.
@@ -29,7 +26,7 @@ Library reference is here: http://iij.github.com/mruby/lib/
 (classes/methods with highlight are implemented).
 
 
-# Features
+## Features
 
  * Added Classes/Modules
    * Digest::MD5/RIPEMD160/SHA1/SHA256/SHA384/SHA512
@@ -67,13 +64,13 @@ http://iij.github.com/mruby/lib/ からリファレンス形式でも参照で�
 ハイライトされているクラス/メソッドが iij/mruby で利用可能なものです。
 
 
-# Branch Policy
+## Branch Policy
 
  * master : tracking upstream (mruby/mruby), synchronized every morning.
  * iij : our main development branch, based on master and includes a lot of improvements we made.
  * pr-hogehoge : branches solely to make pull-requests, based on master (not iij).  we make a pr-hogehoge branch for each pull-request we send.
 
-# Tests for unix-dependent features
+## Tests for unix-dependent features
 
 
 UNIX 環境に依存する機能のテストコードは test/posix ディレクトリにあり、
@@ -88,14 +85,14 @@ $ sh all.sh       # run all tests in test/posix
  * test reports are available: http://iij.github.com/mruby/report/
    * current targets: CentOS6/i386, CentOS6/x86_64, MacOS10.?/ppc, MacOS10.?/x86_64, NetBSD5/i386, NetBSD5/amd64, OpenBSD5.1/i386, OpenBSD5.1/amd64, Ubuntu/i386, Ubuntu/x86_64
 
-# Sample Applications
+## Sample Applications
 
 There are some of sample applications in ``app`` directory. Each of app uses enhancements in our repository.
 
-# License
+## License
 
 This software is licensed under the same license terms of the original mruby.
 
-# Acknowledgement
+## Acknowledgement
  * We use a part of code in following repository as Regexp literals.
     * https://github.com/junjis0203/mruby
