@@ -45,7 +45,8 @@ $ ./test/posix/all.sh
 
 ## Sample Applications
 
-There are some of sample applications in ``app`` directory. Each of app uses enhancements in our repository.
+There are sample applications in ``app`` directory.
+Each of applications uses enhancements in our repository.
 
 ## License
 
