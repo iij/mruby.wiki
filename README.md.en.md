@@ -90,12 +90,12 @@ $ sh all.sh       # run all tests in test/posix
 
 # Sample Applications
 
-There are sample applications in ``app`` directory using improvements on our repository.
+There are some of sample applications in ``app`` directory. Each of app uses enhancements in our repository.
 
 # License
 
 This software is licensed under the same license terms of the original mruby.
 
 # Acknowledgement
- * 正規表現リテラルの実装には、以下のレポジトリのコードを一部流用させていただきました。
+ * We use a part of code in following repository as Regexp literals.
     * https://github.com/junjis0203/mruby
