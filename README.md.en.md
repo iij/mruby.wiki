@@ -2,7 +2,7 @@
 
 # A mruby fork implements unix-dependent features
 
-## Features (another version)
+## Features
 
   * Improvements added to language core
     * Array : ``#uniq`` ``#flatten`` etc.
@@ -27,45 +27,6 @@
 Library reference is here: http://iij.github.com/mruby/lib/
 (classes/methods with highlight are implemented).
 
-
-## Features
-
- * Added Classes/Modules
-   * Digest::MD5/RIPEMD160/SHA1/SHA256/SHA384/SHA512
-   * Digest::HMAC: #reset 以外
-   * Dir: ::[] ::chdir ::chroot ::glob ::home #path #to\_path #inspect 以外
-   * ENV: ::[] ::[]= ::clear ::delete ::inspect ::keys ::size ::store
-          ::to\_a ::to\_hash ::to\_s ::values
-   * Errno::EXXX
-   * File: ::open ::umask ::unlink ::delete ::rename ::exist? ::exists?
-           ::dirname ::basename ::size #path
-   * IO: ::open ::sysopen ::popen ::select
-         #close #closed? #each #each_byte #each_line #read #sync #sync=
-         #write #to_io
-   * IPAddr: ::new #<=> #family #hton #inspect #ipv4? #ipv6? #mask #to\_s #| #~
-   * Process: ::kill ::pid ::ppid
-   * Regexp: ::compile ::last\_match #match
-   * TCPSocket: ::new ::open
-   * UNIXSocket: #addr ::new ::open #peeraddr
-   * Syslog: ::open ::close ::log ::opened? ::ident ::options ::facility
-   * SystemCallError
-
- * Extended Classes/Modules
-   * Array: #- #& #| #pack #uniq #uniq! #flatten #flatten!
-   * Kernel: #exit #load #require #sleep #system #rand #srand
-     * load, require については https://github.com/iij/mruby/wiki/require も参照してください
-     * rand/srand call rand(3)/srand(3) internally
-   * String: #lstrip #rstrip #strip #unpack #gsub #gsub! #sub #sub! #scan
-     * Array#pack, String#unpack で利用できるテンプレート文字列は "m"(base64) 、"H"(16進文字列/上位ニブルが先)と"C"(8bit 符号なし整数) のみです。
-
- * その他の拡張
-   * 正規表現リテラル
-   * C + Ruby の両方の言語で実装可能な拡張モジュール
-
-http://iij.github.com/mruby/lib/ からリファレンス形式でも参照できます。
-ハイライトされているクラス/メソッドが iij/mruby で利用可能なものです。
-
-
 ## Branch Policy
 
  * master : tracking upstream (mruby/mruby), synchronized every morning.
@@ -74,17 +35,12 @@ http://iij.github.com/mruby/lib/ からリファレンス形式でも参照で�
 
 ## Tests for unix-dependent features
 
-
-UNIX 環境に依存する機能のテストコードは test/posix ディレクトリにあり、
-以下のコマンドで実行できます。
+If you want to run tests for unix-dependent features, try the following command:
 
 ```
-$ cd test/posix   # go to test/posix directory
-$ sh all.sh       # run all tests in test/posix
+$ ./test/posix/all.sh
 ```
-
- * 各種OSでのテスト結果を http://iij.github.com/mruby/report/ で公開しています
- * test reports are available: http://iij.github.com/mruby/report/
+ * test reports on a variety of platforms are available: http://iij.github.com/mruby/report/
    * current targets: CentOS6/i386, CentOS6/x86_64, MacOS10.?/ppc, MacOS10.?/x86_64, NetBSD5/i386, NetBSD5/amd64, OpenBSD5.1/i386, OpenBSD5.1/amd64, Ubuntu/i386, Ubuntu/x86_64
 
 ## Sample Applications
