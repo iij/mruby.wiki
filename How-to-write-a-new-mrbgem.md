@@ -28,7 +28,10 @@ $ make clean
 (GEMS.active を変更した後は clean が必要)
 $ make
 $ make test
+```
 
+古い拡張の削除:
+```
 $ vi include/mrbconf.h
 (DISABLE_DIR の類を削除する)
 $ vi src/init_ext.c
