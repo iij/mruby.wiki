@@ -1,3 +1,5 @@
+(README in English)
+
 # A mruby fork implements unix-dependent features
 
 ## Features (another version)
