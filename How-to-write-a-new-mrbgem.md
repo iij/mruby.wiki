@@ -15,7 +15,6 @@ $ cd
 $ git clone git@github.com:iij/mruby-dir.git
 $ cd mruby-dir
 $ cat >.gitignore
-Makefile
 gem_*
 gem-*
 mrb-*.a
@@ -37,6 +36,15 @@ $ mkdir test
 $ touch test/dir.rb 
 (何も無いとエラーになるため空ファイルを作っておく)
 ```
+0. 古い拡張の削除:
+```
+$ vi include/mrbconf.h
+(DISABLE_DIR の類を削除する)
+$ vi src/init_ext.c
+(mrb_init_dir の類を削除する)
+$ rm -r src/ext/dir
+$ rm mrblib/ext/dir.rb
+```
 0. コンパイル & テスト
 ```-
 $ cd ~/mruby
@@ -46,13 +54,4 @@ $ make clean
 (GEMS.active を変更した後は clean が必要)
 $ make
 $ make test
-```
-0. 古い拡張の削除:
-```
-$ vi include/mrbconf.h
-(DISABLE_DIR の類を削除する)
-$ vi src/init_ext.c
-(mrb_init_dir の類を削除する)
-$ rm -r src/ext/dir
-$ rm mrblib/ext/dir.rb
 ```
