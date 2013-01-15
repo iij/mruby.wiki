@@ -11,4 +11,5 @@ matz さんに聞いておきたいこと、確認していきたいことをま
 * sogabe
 
 * tsahara-iij
-
+  * Regexp, IO の今後
+  * コンパイラは今後もCで書くのか
