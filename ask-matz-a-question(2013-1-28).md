@@ -1,11 +1,14 @@
 matz さんに聞いておきたいこと、確認していきたいことをまとめておくページ
 
+* akiray03
+
+* ak-mochi-iij
+
 * kouki-o-iij
   * 正規表現クラスの拡張ポリシー
   * parse.y を触る拡張の方針について
 
+* sogabe
+
 * tsahara-iij
 
-* akiray03
-
-* ak-mochi-iij
