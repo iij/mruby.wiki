@@ -1,6 +1,6 @@
 (README in English)
 
-# A mruby fork implements unix-dependent features
+# An mruby fork that implements unix-dependent features
 
 ## Features
 
@@ -45,8 +45,8 @@ $ ./test/posix/all.sh
 
 ## Sample Applications
 
-There are sample applications in ``app`` directory.
-Each of applications uses enhancements in our repository.
+There are sample applications in the ``app`` directory.
+Each sample application uses enhancements from our repository.
 
 ## License
 
