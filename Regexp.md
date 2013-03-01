@@ -34,7 +34,7 @@ Regexp:
 ## 比較
 ```txt
                  onigmo     posix oniguruma  pcre
-binary size:       213K      118K      200K  163K
+binary size:       213K      122K      200K  163K
 runtime size:       360       284       356   292
 
 binary size は ls -l
