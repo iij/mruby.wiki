@@ -35,7 +35,7 @@ Regexp:
 ```txt
                  onigmo     posix oniguruma  pcre
 binary size:       213K      118K      200K  163K
-runtime size:       332       260       320   240
+runtime size:       360       284       356   292
 
 binary size は ls -l
 runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
