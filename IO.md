@@ -18,41 +18,42 @@
  - 本家mrubyでIO, Fileが使えるところがゴール
 
 ## 必要なメソッド
+ - `*` が付いているメソッドから実装していく
 
 ### cで書くもの
 ```
-IO#new
-IO#close
-IO#closed?
-IO.__popen__  : IO.popen のブロック非対応版
-IO.select :あとまわし？
-IO#read
-IO#write
-IO#sync
-IO#sync=
-IO#flush
-File.umask
-File.unlink, delete
-File.rename
-File.exist?, exists?
-File.dirname
-File.basename
-File.realpath
-File.size
-File._getwd   : File.expand_path用のutil
-File._gethome : File.expand_path用のutil
-File#flock
+* IO#new
+* IO#close
+* IO#closed?
+  IO.__popen__  : IO.popen のブロック非対応版
+  IO.select :あとまわし？
+* IO#read
+* IO#write
+* IO#sync
+* IO#sync=
+  IO#flush
+  File.umask
+  File.unlink, delete
+  File.rename
+  File.exist?, exists?
+  File.dirname
+  File.basename
+  File.realpath
+  File.size
+  File._getwd   : File.expand_path用のutil
+  File._gethome : File.expand_path用のutil
+  File#flock
 ```
 
 ### rubyで書く
 ```
-IO.open
-IO.popen
-IO#gets
-IO#puts
-IO#print
-IO#each, #each_line
-File.open
-File.expand_path
-File#path
+* IO.open
+  IO.popen
+* IO#gets
+* IO#puts
+* IO#print
+* IO#each, #each_line
+* File.open
+  File.expand_path
+  File#path
 ```
