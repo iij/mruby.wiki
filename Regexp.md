@@ -33,9 +33,9 @@ Regexp:
 # ライブラリ
 ## 比較
 ```txt
-                 onigmo     posix oniguruma pcre
-binary size:       213K      118K      200K 121K
-runtime size:       332       260       320  ???
+                 onigmo     posix oniguruma  pcre
+binary size:       213K      118K      200K  163K
+runtime size:       332       260       320   240
 
 binary size は ls -l
 runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
