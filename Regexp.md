@@ -33,9 +33,9 @@ Regexp:
 # ライブラリ
 ## 比較
 ```txt
-                 onigmo     posix
-binary size:       213K      118K
-runtime size:   268-276   228-236
+                 onigmo     posix oniguruma
+binary size:       213K      118K      200K
+runtime size:   268-280   228-236   288-296
 
 binary size は ls -l
 runtime size は ./regexp hoge& して一回空行を入れた直後の ps l の RSS
