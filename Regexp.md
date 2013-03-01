@@ -38,3 +38,7 @@ Regexp:
 (C++ なので除外)
 
 ### pcre
+
+### tre
+* "lightweight" と言っているので機能が足りなさそうな雰囲気。
+* https://github.com/laurikari/tre/
