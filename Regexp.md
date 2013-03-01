@@ -33,9 +33,9 @@ Regexp:
 # ライブラリ
 ## 比較
 ```txt
-                 onigmo     posix oniguruma
-binary size:       213K      118K      200K
-runtime size:       332       260       320
+                 onigmo     posix oniguruma pcre
+binary size:       213K      118K      200K 121K
+runtime size:       332       260       320  ???
 
 binary size は ls -l
 runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
@@ -50,6 +50,10 @@ runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
 * https://bugs.ruby-lang.org/issues/5820
  
 ### pcre
+* Perl5 互換の正規表現をC言語で実装したライブラリ
+  * 機能は十分っぽい
+* http://www.pcre.org/
+* http://perldoc.perl.org/perlre.html
 
 ### tre
 * "lightweight" と言っているので機能が足りなさそうな雰囲気。
