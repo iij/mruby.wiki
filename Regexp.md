@@ -61,3 +61,5 @@ runtime size は ./regexp hoge& して一回空行を入れた直後の ps l の
 (C++ なので除外)
 ### Henry Spencer's
 (これの改良版が 4.4BSD に入ったそうなのでたぶん libc regexp のサブセット)
+### t-rex
+(小さすぎ機能が足りない)
