@@ -30,7 +30,18 @@ Regexp:
 ## 要検討事項
 * $1... はいくつまでサポートするか?
 
-## ライブラリ
+# ライブラリ
+## 比較
+```txt
+                 onigmo     posix
+binary size:       213K      118K
+runtime size:   268-276   228-236
+
+binary size は ls -l
+runtime size は ./regexp hoge& して一回空行を入れた直後の ps l の RSS
+```
+
+## 詳細
 ### oniguruma
 ### onigmo
 * oniguruma の後継のようだ。oniguruma を使う理由は無いか?
