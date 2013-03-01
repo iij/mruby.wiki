@@ -142,3 +142,73 @@ IO#ungetc
 IO#write
 IO#write_nonblock
 ```
+
+### File
+ - http://doc.ruby-lang.org/ja/1.9.3/class/File.html
+```
+File.absolute_path
+File.atime
+File.basename
+File.blockdev?   // FileTest
+File.chardev?    // FileTest
+File.chmod
+File.chown
+File.ctime
+File.delete, File.unlink
+File.directory?   // FileTest
+File.dirname
+File.executable?   // FileTest
+File.executable_real?   // FileTest
+File.exist?, exists?   // FileTest
+File.expand_path
+File.extname
+File.file?        // FileTest
+File.fnmatch, File.fnmatch?
+File.ftype
+File.grpowned?    // FileTest
+File.identical?   // FileTest
+File.join
+File.lchmod
+File.lchown
+File.link
+File.lstat
+File.mtime
+File.new, File.open
+File.owned?       // FileTest
+File.path
+File.pipe?        // FileTest
+File.readable?    // FileTest
+File.readable_real? // FileTest
+File.readlink
+File.realdirpath
+File.realpath
+File.rename
+File.setgid?      // FileTest
+File.setuid?      // FileTest
+File.size
+File.size?        // FileTest
+File.socket?      // FileTest
+File.split
+File.stat
+File.sticky?      // FileTest
+File.symlink
+File.symlink?     // FileTest
+File.truncate
+File.umask
+File.utime
+File.world_readable?
+File.world_writable?
+File.writable?    // FileTest
+File.writable_real? // FileTest
+File.zero?        // FileTest
+File#atime
+File#chmod
+File#chown
+File#ctime
+File#flock
+File#lstat
+File#mtime
+File#path, File#to_path
+File#size
+File#truncate
+```
