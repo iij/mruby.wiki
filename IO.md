@@ -53,6 +53,8 @@
 * IO#puts
 * IO#print
 * IO#each, #each_line
+  IO#readline
+  IO#readlines
 * File.open
   File.expand_path
   File#path
