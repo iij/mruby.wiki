@@ -34,6 +34,12 @@ Regexp:
 ### oniguruma
 ### onigmo
 
+### glib/gregexp
+(pcre のラッパーなので除外)
+
+### Henry Spencer's
+(これの改良版が 4.4BSD に入ったそうなのでたぶん libc regexp のサブセット)
+
 ### Google re2
 (C++ なので除外)
 
