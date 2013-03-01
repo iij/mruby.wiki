@@ -34,7 +34,7 @@ Regexp:
 ### oniguruma
 ### onigmo
 * oniguruma の後継のようだ。oniguruma を使う理由は無いか?
-* http://www.ruby-forum.com/topic/3313606
+* https://bugs.ruby-lang.org/issues/5820
  
 ### pcre
 
