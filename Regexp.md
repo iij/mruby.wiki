@@ -35,10 +35,10 @@ Regexp:
 ```txt
                  onigmo     posix oniguruma
 binary size:       213K      118K      200K
-runtime size:   268-280   228-236   288-296
+runtime size:       332       260       320
 
 binary size は ls -l
-runtime size は ./regexp hoge& して一回空行を入れた直後の ps l の RSS
+runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
 ```
 
 ## 詳細
