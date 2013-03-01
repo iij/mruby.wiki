@@ -47,6 +47,7 @@ runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
 
 ### onigmo
 * oniguruma の後継のようだ。oniguruma を使う理由は無いか?
+* https://github.com/k-takata/Onigmo
 * https://bugs.ruby-lang.org/issues/5820
  
 ### pcre
