@@ -33,18 +33,18 @@ Regexp:
 ## ライブラリ
 ### oniguruma
 ### onigmo
-
-### glib/gregexp
-(pcre のラッパーなので除外)
-
-### Henry Spencer's
-(これの改良版が 4.4BSD に入ったそうなのでたぶん libc regexp のサブセット)
-
-### Google re2
-(C++ なので除外)
-
+* oniguruma の後継のようだ。oniguruma を使う理由は無いか?
+* http://www.ruby-forum.com/topic/3313606
+ 
 ### pcre
 
 ### tre
 * "lightweight" と言っているので機能が足りなさそうな雰囲気。
 * https://github.com/laurikari/tre/
+
+### glib/gregexp
+(pcre のラッパーなので除外)
+### Google re2
+(C++ なので除外)
+### Henry Spencer's
+(これの改良版が 4.4BSD に入ったそうなのでたぶん libc regexp のサブセット)
