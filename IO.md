@@ -68,14 +68,14 @@
 | IO.binread                 |           |          |      |
 | IO.binwrite                |           |          |      |
 | IO.copy_stream             |           |          |      |
-| IO.new, IO.for_fd, IO.open |           |          |      |
+| IO.new, IO.for_fd, IO.open | IO.new, IO.open |          |      |
 | IO.foreach                 |           |          |      |
 | IO.pipe                    |           |          |      |
-| IO.popen                   |           |          |      |
+| IO.popen                   |  o        |          |      |
 | IO.read                    |           |          |      |
 | IO.readlines               |           |          |      |
-| IO.select                  |           |          |      |
-| IO.sysopen                 |           |          |      |
+| IO.select                  |  o        |          |      |
+| IO.sysopen                 |  o        |          |      |
 | IO.try_convert             |           |          |      |
 | IO.write                   |           |          |      |
 | IO#<<                      |           |          |      |
@@ -87,27 +87,27 @@
 | IO#bytes                   |           |          |      |
 | IO#chars                   |           |          |      |
 | IO#clone, IO#dup           |           |          |      |
-| IO#close                   |           |          |      |
+| IO#close                   |  o        |          |      |
 | IO#close_on_exec=          |           |          |      |
 | IO#close_on_exec?          |           |          |      |
 | IO#close_read              |           |          |      |
 | IO#close_write             |           |          |      |
-| IO#closed?                 |           |          |      |
+| IO#closed?                 |  o        |          |      |
 | IO#codepoints              |           |          | obsolete |
-| IO#each_byte               |           |          |      |
+| IO#each_byte               |  o        |          |      |
 | IO#each_char               |           |          |      |
 | IO#each_codepoint          |           |          |      |
-| IO#each_line               |           |          |      |
+| IO#each_line               |  o        |          |      |
 | IO#eof, IO#eof?            |           |          |      |
 | IO#external_encoding       |           |          |      |
 | IO#fcntl                   |           |          |      |
 | IO#fdatasync               |           |          |      |
 | IO#fileno, IO#to_i         |           |          |      |
-| IO#flush                   |           |          |      |
+| IO#flush                   |  o        |          |      |
 | IO#fsync                   |           |          |      |
 | IO#getbyte                 |           |          |      |
-| IO#getc                    |           |          |      |
-| IO#gets                    |           |          |      |
+| IO#getc                    |   o       |          |      |
+| IO#gets                    |   o       |          |      |
 | IO#internal_encoding       |           |          |      |
 | IO#ioctl                   |           |          |      |
 | IO#isatty, IO#tty?         |           |          |      |
@@ -117,11 +117,11 @@
 | IO#pid                     |           |          |      |
 | IO#pos, IO#tell            |           |          |      |
 | IO#pos=                    |           |          |      |
-| IO#print                   |           |          |      |
-| IO#printf                  |           |          |      |
+| IO#print                   |   o       |          |      |
+| IO#printf                  |   o       |          |      |
 | IO#putc                    |           |          |      |
-| IO#puts                    |           |          |      |
-| IO#read                    |           |          |      |
+| IO#puts                    |   o       |          |      |
+| IO#read                    |   o       |          |      |
 | IO#read_nonblock           |           |          |      |
 | IO#readbyte                |           |          |      |
 | IO#readchar                |           |          |      |
@@ -133,15 +133,15 @@
 | IO#seek                    |           |          |      |
 | IO#set_encoding            |           |          |      |
 | IO#stat                    |           |          |      |
-| IO#sync                    |           |          |      |
-| IO#sync=                   |           |          |      |
+| IO#sync                    |   o       |          |      |
+| IO#sync=                   |   o       |          |      |
 | IO#sysread                 |           |          |      |
 | IO#sysseek                 |           |          |      |
 | IO#syswrite                |           |          |      |
-| IO#to_io                   |           |          |      |
+| IO#to_io                   |   o       |          |      |
 | IO#ungetbyte               |           |          |      |
 | IO#ungetc                  |           |          |      |
-| IO#write                   |           |          |      |
+| IO#write                   |   o       |          |      |
 | IO#write_nonblock          |           |          |      |
 
 ### File
