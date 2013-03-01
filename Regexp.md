@@ -43,6 +43,8 @@ runtime size は ./regexp hoge& して一回空行を入れた直後の ps l の
 
 ## 詳細
 ### oniguruma
+* http://www.geocities.jp/kosako3/oniguruma/
+
 ### onigmo
 * oniguruma の後継のようだ。oniguruma を使う理由は無いか?
 * https://bugs.ruby-lang.org/issues/5820
