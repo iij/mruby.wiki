@@ -53,9 +53,92 @@
 * IO#puts
 * IO#print
 * IO#each, #each_line
-  IO#readline
-  IO#readlines
 * File.open
   File.expand_path
   File#path
+```
+
+## crubyのメソッド一覧
+
+### IO
+ - http://doc.ruby-lang.org/ja/1.9.3/class/IO.html
+```
+IO.binread
+IO.binwrite
+IO.copy_stream
+IO.new, IO.for_fd, IO.open
+IO.foreach
+IO.pipe
+IO.popen
+IO.read
+IO.readlines
+IO.select
+IO.sysopen
+IO.try_convert
+IO.write
+IO#<<
+IO#advise
+IO#autoclose=
+IO#autoclose?
+IO#binmode
+IO#binmode?
+IO#bytes
+IO#chars
+IO#clone, IO#dup
+IO#close
+IO#close_on_exec=
+IO#close_on_exec?
+IO#close_read
+IO#close_write
+IO#closed?
+IO#codepoints // obsolete
+IO#each_byte
+IO#each_char
+IO#each_codepoint
+IO#each_line
+IO#eof, IO#eof?
+IO#external_encoding
+IO#fcntl
+IO#fdatasync
+IO#fileno, IO#to_i
+IO#flush
+IO#fsync
+IO#getbyte
+IO#getc
+IO#gets
+IO#internal_encoding
+IO#ioctl
+IO#isatty, IO#tty?
+IO#lineno
+IO#lineno=
+IO#lines // obsolete
+IO#pid
+IO#pos, IO#tell
+IO#pos=
+IO#print
+IO#printf
+IO#putc
+IO#puts
+IO#read
+IO#read_nonblock
+IO#readbyte
+IO#readchar
+IO#readline
+IO#readlines
+IO#readpartial
+IO#reopen
+IO#rewind
+IO#seek
+IO#set_encoding
+IO#stat
+IO#sync
+IO#sync=
+IO#sysread
+IO#sysseek
+IO#syswrite
+IO#to_io
+IO#ungetbyte
+IO#ungetc
+IO#write
+IO#write_nonblock
 ```
