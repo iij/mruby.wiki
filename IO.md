@@ -62,6 +62,7 @@
 
 ### IO
  - http://doc.ruby-lang.org/ja/1.9.3/class/IO.html
+
 | method                     | iij/mruby | mruby-io | memo |
 | -------------------------  | --------- | -------- | ---- |
 | IO.binread                 |           |          |      |
