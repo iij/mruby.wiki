@@ -67,3 +67,6 @@ runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
 (これの改良版が 4.4BSD に入ったそうなのでたぶん libc regexp のサブセット)
 ### t-rex
 (小さすぎ機能が足りない)
+### regen
+* https://github.com/sinya8282/Regen
+(C++ なので除外)
