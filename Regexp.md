@@ -1,3 +1,9 @@
-* Implementation
+## 実装のメモ
 
-parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコンパイルする。
+parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコンパイルする。optstr は常に付く。
+
+## 実現すべき機能
+* 正規表現リテラル入り .rb の .mrb へのコンパイル
+
+## 要検討事項
+* $1... はいくつまでサポートするか?
