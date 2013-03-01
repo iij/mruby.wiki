@@ -151,32 +151,32 @@
 | --------------------------- | --------- | -------- | ---- |
 | File.absolute_path          |           |          |      |
 | File.atime                  |           |          |      |
-| File.basename               |           |          |      |
+| File.basename               |   o       |          |      |
 | File.blockdev?              |           |          | FileTest |
 | File.chardev?               |           |          | FileTest |
 | File.chmod                  |           |          |      |
 | File.chown                  |           |          |      |
 | File.ctime                  |           |          |      |
-| File.delete, File.unlink    |           |          |      |
+| File.delete, File.unlink    |   o       |          |      |
 | File.directory?             |           |          | FileTest |
-| File.dirname                |           |          |      |
+| File.dirname                |   o       |          |      |
 | File.executable?            |           |          | FileTest |
 | File.executable_real?       |           |          | FileTest |
-| File.exist?, exists?        |           |          | FileTest |
-| File.expand_path            |           |          |      |
+| File.exist?, exists?        |   o       |          | FileTest |
+| File.expand_path            |   o       |          |      |
 | File.extname                |           |          |      |
 | File.file?                  |           |          | FileTest |
 | File.fnmatch, File.fnmatch? |           |          |      |
 | File.ftype                  |           |          |      |
 | File.grpowned?              |           |          | FileTest |
 | File.identical?             |           |          | FileTest |
-| File.join                   |           |          |      |
+| File.join                   |   o       |          |      |
 | File.lchmod                 |           |          |      |
 | File.lchown                 |           |          |      |
 | File.link                   |           |          |      |
 | File.lstat                  |           |          |      |
 | File.mtime                  |           |          |      |
-| File.new, File.open         |           |          |      |
+| File.new, File.open         |   o       |          |      |
 | File.owned?                 |           |          | FileTest |
 | File.path                   |           |          |      |
 | File.pipe?                  |           |          | FileTest |
@@ -184,11 +184,11 @@
 | File.readable_real?         |           |          | FileTest |
 | File.readlink               |           |          |      |
 | File.realdirpath            |           |          |      |
-| File.realpath               |           |          |      |
-| File.rename                 |           |          |      |
+| File.realpath               |   o       |          |      |
+| File.rename                 |   o       |          |      |
 | File.setgid?                |           |          | FileTest |
 | File.setuid?                |           |          | FileTest |
-| File.size                   |           |          |      |
+| File.size                   |   o       |          |      |
 | File.size?                  |           |          | FileTest |
 | File.socket?                |           |          | FileTest |
 | File.split                  |           |          |      |
@@ -197,7 +197,7 @@
 | File.symlink                |           |          |      |
 | File.symlink?               |           |          | FileTest |
 | File.truncate               |           |          |      |
-| File.umask                  |           |          |      |
+| File.umask                  |   o       |          |      |
 | File.utime                  |           |          |      |
 | File.world_readable?        |           |          |      |
 | File.world_writable?        |           |          |      |
@@ -211,6 +211,6 @@
 | File#flock                  |           |          |      |
 | File#lstat                  |           |          |      |
 | File#mtime                  |           |          |      |
-| File#path, File#to_path     |           |          |      |
-| File#size                   |           |          |      |
+| File#path, File#to_path     | File#path |          |      |
+| File#size                   |  o        |          |      |
 | File#truncate               |           |          |      |
