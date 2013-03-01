@@ -33,11 +33,11 @@
 * IO#sync=
   IO#flush
   File.umask
-  File.unlink, delete
+* File.unlink, delete
   File.rename
-  File.exist?, exists?
-  File.dirname
-  File.basename
+* File.exist?, exists?
+* File.dirname  : rubyで書ける?
+  File.basename : rubyで書ける?
   File.realpath
   File.size
   File._getwd   : File.expand_path用のutil
