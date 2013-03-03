@@ -1,3 +1,7 @@
+## やること
+1. 正規表現エンジンを比較する。バイナリサイズ、実行時サイズ、オブジェクトの生成に伴うメモリ消費の増加、速度。
+2. mruby Regexp 実装と CRuby / ISO Ruby との仕様の違いを調べる。
+
 ## 実装のメモ
 
 parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコンパイルする。optstr は常に付く。
