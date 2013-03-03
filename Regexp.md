@@ -5,15 +5,6 @@
 2. [[Regexp Specification]]: mruby Regexp 実装と CRuby / ISO Ruby との仕様の違いを調べる。メソッド数レベルの違いと、挙動の違い。
 3. テストファーストで実装する。
 
-
-
-## 仕様調査
-### vs ISO Ruby
-
-
-### vs CRuby
-http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
-
 ## 実装
 
 ### Regexp クラス
