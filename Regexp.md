@@ -1,18 +1,18 @@
-# やること
+# Regexp
+
+## やること
 1. 正規表現エンジンを比較する。バイナリサイズ、実行時サイズ、オブジェクトの生成に伴うメモリ消費の増加、速度。
 2. mruby Regexp 実装と CRuby / ISO Ruby との仕様の違いを調べる。メソッド数レベルの違いと、挙動の違い。
 3. テストファーストで実装する。
 
-# 仕様調査
-## vs ISO Ruby
+## 仕様調査
+### vs ISO Ruby
 
 
-## vs CRuby
+### vs CRuby
 http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 
-# 実装
-## メモ
-parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコンパイルする。optstr は常に付く。
+## 実装
 
 ### Regexp クラス
 Regexp:
@@ -36,14 +36,19 @@ Regexp:
  $~ : Regexp.last_match
 ```
 
+### MatchData
+
+### リテラル
+parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコンパイルする。optstr は常に付く。
+
+
 ## 実現すべき機能
 * 正規表現リテラル入り .rb の .mrb へのコンパイル
 
 ## 要検討事項
 * $1... はいくつまでサポートするか?
 
-# ライブラリ
-## 比較
+## 正規表現エンジンの比較
 ```txt
                  onigmo   posix oniguruma  pcre
 binary size:       213K    122K      200K  163K
@@ -53,24 +58,20 @@ binary size は ls -l
 runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
 ```
 
-## 詳細
 ### oniguruma
 * http://www.geocities.jp/kosako3/oniguruma/
 
 ### onigmo
-* oniguruma の後継のようだ。oniguruma を使う理由は無いか?
+* oniguruma の後継(fork)
 * https://github.com/k-takata/Onigmo
 * https://bugs.ruby-lang.org/issues/5820
  
 ### pcre
 * Perl5 互換の正規表現をC言語で実装したライブラリ
-  * 機能は十分っぽい
+  * 機能は一部足りない?
 * http://www.pcre.org/
 * http://perldoc.perl.org/perlre.html
 
-### tre
-* "lightweight" と言っているので機能が足りなさそうな雰囲気。
-* https://github.com/laurikari/tre/
 
 ### glib/gregexp
 (pcre のラッパーなので除外)
@@ -78,8 +79,11 @@ runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
 (C++ なので除外)
 ### Henry Spencer's
 (これの改良版が 4.4BSD に入ったそうなのでたぶん libc regexp のサブセット)
+### regen
+(C++ なので除外)
+https://github.com/sinya8282/Regen
 ### t-rex
 (小さすぎ機能が足りない)
-### regen
-* https://github.com/sinya8282/Regen
-(C++ なので除外)
+### tre
+(機能が足りないため除外)
+https://github.com/laurikari/tre/
