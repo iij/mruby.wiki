@@ -2,7 +2,7 @@
 
 ## やること
 1. [[Regexp Engines]]: 正規表現エンジンを比較する。バイナリサイズ、実行時サイズ、オブジェクトの生成に伴うメモリ消費の増加、速度。
-2. mruby Regexp 実装と CRuby / ISO Ruby との仕様の違いを調べる。メソッド数レベルの違いと、挙動の違い。
+2. [[Regexp Specification]]: mruby Regexp 実装と CRuby / ISO Ruby との仕様の違いを調べる。メソッド数レベルの違いと、挙動の違い。
 3. テストファーストで実装する。
 
 
