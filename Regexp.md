@@ -1,9 +1,17 @@
-## やること
+# やること
 1. 正規表現エンジンを比較する。バイナリサイズ、実行時サイズ、オブジェクトの生成に伴うメモリ消費の増加、速度。
-2. mruby Regexp 実装と CRuby / ISO Ruby との仕様の違いを調べる。
+2. mruby Regexp 実装と CRuby / ISO Ruby との仕様の違いを調べる。メソッド数レベルの違いと、挙動の違い。
+3. テストファーストで実装する。
 
-## 実装のメモ
+# 仕様調査
+## vs ISO Ruby
 
+
+## vs CRuby
+http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
+
+# 実装
+## メモ
 parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコンパイルする。optstr は常に付く。
 
 ### Regexp クラス
@@ -37,9 +45,9 @@ Regexp:
 # ライブラリ
 ## 比較
 ```txt
-                 onigmo     posix oniguruma  pcre
-binary size:       213K      122K      200K  163K
-runtime size:       360       284       356   292
+                 onigmo   posix oniguruma  pcre
+binary size:       213K    122K      200K  163K
+runtime size:       360     284       356   292
 
 binary size は ls -l
 runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
