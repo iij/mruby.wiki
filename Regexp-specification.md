@@ -47,7 +47,7 @@ http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | #string          | o               | |
 | #to_a            | o               | |
 | #to_s            | o               | |
-| #values_at       | x               | |
+| #values_at       | x               | #[] から容易に実装できる |
 
 
 ## 注意点
