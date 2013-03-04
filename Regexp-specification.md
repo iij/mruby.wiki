@@ -10,8 +10,8 @@ http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | オプション i, x, m | o               | |
 | オプション o       | x               | |
 | **Regexp**           |                 | (t=testあり) |
-| .compile .new    | x               | t |
-| .escape .quote   | x               | t |
+| .compile .new    | o               | t |
+| .escape .quote   | o                | t |
 | .last_match      | o               | t, ローカルスコープが難しい |
 | .try_convert     | x               | |
 | .union           | x               | |
