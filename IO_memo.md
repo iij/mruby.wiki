@@ -26,5 +26,12 @@
    * IO#read も IO#sysread を呼べばOK
    * IO#read(size) は、 sizeに達するまで待つ
    * バッファリングしつつIO#sysreadを呼ぶ、ユーティリティメソッドを用意する。
+     * IO#read(size) との違いは、 sizeが maxlength である点
+     * (maxlengthに達していなくても、読めるだけ読んだら、ブロックせずに返す)
 
+### IO#_read(maxlength)
+ * 指定されたmaxlengthを上限に、IO#sysreadを使ってデータを読み込む
+   * IO#read(size) と違って、 size に達していなくても、読み込むデータが無くなれば、そこまでのデータを返す
+ * EOFに達した時は EOFError を返す (IO#sysreadと同じ)
+ * maxlengthは、バッファサイズ(BUF_SIZE)以下でなければならない (maxlength <= BUF_SIZE)
 
