@@ -14,6 +14,8 @@
 ## 調べること / 決めたこと
 
  * fptr->f2 の使われ方 (後で泣かないように!)
+   * pipeでread/writeが使えるときに、write用に利用している
+   * select の writers
  * バッファリングはmrubyで実装する。IO.syswrite, sysread を提供する。
  * IO.new と IO.popen の挙動から確認していく
 
