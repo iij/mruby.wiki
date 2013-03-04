@@ -18,5 +18,13 @@
    * select の writers
  * バッファリングはmrubyで実装する。IO.syswrite, sysread C言語で実装して提供する。
  * IO.new と IO.popen の挙動から確認していく
+ * 書く側は、IO#write がバッファされるOutputのプリミティブなメソッド。
+   * write buffer を用意するならば、IO#writeで考慮すれば良い
+   * だけど、たぶん write buffer は要らない (?)
+ * 読む側は、バッファされるプリミティブなメソッドが示されていない
+   * IO#gets, IO#getc, IO#readlines, ... etc は、バッファリングしつつ IO#sysread を呼べばOK
+   * IO#read も IO#sysread を呼べばOK
+   * IO#read(size) は、 sizeに達するまで待つ
+   * バッファリングしつつIO#sysreadを呼ぶ、ユーティリティメソッドを用意する。
 
 
