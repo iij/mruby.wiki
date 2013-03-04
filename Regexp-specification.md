@@ -9,7 +9,7 @@ http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | ---------------- | --------------- | ---- |
 | オプション i, x, m | o               | |
 | オプション o       | x               | |
-| Regexp           |                 | (t=testあり) |
+| **Regexp**           |                 | (t=testあり) |
 | .compile .new    | x               | t |
 | .escape .quote   | x               | t |
 | .last_match      | o               | t, ローカルスコープが難しい |
