@@ -9,13 +9,27 @@ http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | ---------------- | --------------- | ---- |
 | オプション i, x, m | o               | |
 | オプション o       | x               | |
-| Regexp           |                 | |
-| .compile .new    | x               | test |
-| .escape .quote   | x               | なくても良い  |
-| .last_match      | o               | ローカルスコープが難しい |
+| Regexp           |                 | (t=testあり) |
+| .compile .new    | x               | t |
+| .escape .quote   | x               | t |
+| .last_match      | o               | t, ローカルスコープが難しい |
 | .try_convert     | x               | |
 | .union           | x               | |
-
+| #== #eql?        | o               | t |
+| #===             | o               | t |
+| #=~              | o               | t |
+| #casefold?       | o               | t |
+| #encoding        | x               | 後回し |
+| #fixed_encoding? | x               | 後回し |
+| #hash            | x               | |
+| #inspect         | o               | |
+| #match           | o               | t |
+| #named_captures  | x               | |
+| #names           | x               | |
+| #options         | o               | t? |
+| #source          | o               | |
+| #to_s            | o               | |
+| #~               | x               | |
 
 
 ## 注意点
