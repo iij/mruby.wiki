@@ -33,4 +33,3 @@ http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 
 
 ## 注意点
-* オプションは i, o, x, m が定義されている。
