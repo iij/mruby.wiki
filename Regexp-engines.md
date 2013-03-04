@@ -22,6 +22,8 @@ runtime size は ./regexp lynx /etc/lynx.cfg & した時の ps l の RSS
   * 機能は一部足りない?
 * http://www.pcre.org/
 * http://perldoc.perl.org/perlre.html
+* @kaishuu0123 pcreは(当時は？)Unicodeしか対応していませんでしたので、1.9のマルチエンコーディングに対応できませんでした。一部機能が足りないという事もあるんですが。
+  * 一部機能が足りない、というところを調べる
 
 
 ### glib/gregexp
