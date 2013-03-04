@@ -31,5 +31,23 @@ http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | #to_s            | o               | |
 | #~               | x               | |
 
+### MatchData
+| Method           | iij/mruby       | Memo |
+| ---------------- | --------------- | ---- |
+| #[]              | o               | |
+| #begin           | o               | |
+| #captures        | o               | |
+| #end             | o               | |
+| #length #size    | o               | |
+| #names           | x               | .regexp.names で実装できる |
+| #offset          | o               | |
+| #post_match      | o               | |
+| #pre_match       | o               | |
+| #regexp          | x               | easy |
+| #string          | o               | |
+| #to_a            | o               | |
+| #to_s            | o               | |
+| #values_at       | x               | |
+
 
 ## 注意点
