@@ -22,7 +22,7 @@ http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | #encoding        | x               | 後回し |
 | #fixed_encoding? | x               | 後回し |
 | #hash            | x               | |
-| #inspect         | x               | テストを足すと abort |
+| #inspect         | o               | テストを足すと abort |
 | #match           | o               | t |
 | #named_captures  | x               | |
 | #names           | x               | |
