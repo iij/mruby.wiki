@@ -40,4 +40,4 @@ parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコン
 
 ## 要検討事項
 * $1... はいくつまでサポートするか?
-
+* pcre_malloc / pcre_free の置き換え
