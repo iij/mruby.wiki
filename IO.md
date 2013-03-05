@@ -72,7 +72,7 @@
 | IO.new, IO.for_fd, IO.open | IO.new, IO.open |  o  |     |
 | IO.foreach                 |           |          |      |
 | IO.pipe                    |           |          |      |
-| IO.popen                   |  o        |          |      |
+| IO.popen                   |  o        |    o     |      |
 | IO.read                    |           |          |      |
 | IO.readlines               |           |          |      |
 | IO.select                  |  o        |          |      |
