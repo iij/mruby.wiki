@@ -46,5 +46,17 @@ CRuby 2.0.0: http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | #to_s            | o               | i |
 | #values_at       | x               | #[] から容易に実装できる |
 
+### String
+| Method           | iij/mruby       | Memo |
+| ---------------- | --------------- | ---- |
+| #[re] #slice #slice! | o           | i |
+| #match           | o               | i |
+| #gsub #gsub!     | o               | i |
+| #index           | o               |  |
+| #rindex          | o               |  |
+| #scan            | o               | i |
+| #split           | o               | i,t |
+| #sub #sub!       | o               | i,t |
+
 
 ## 注意点
