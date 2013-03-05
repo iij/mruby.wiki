@@ -107,7 +107,7 @@
 | IO#flush                   |  o        |          |      |
 | IO#fsync                   |           |          |      |
 | IO#getbyte                 |           |          |      |
-| IO#getc                    |   o       |          |      |
+| IO#getc                    |   o       |    o     |      |
 | IO#gets                    |   o       |    o     |      |
 | IO#internal_encoding       |           |          |      |
 | IO#ioctl                   |           |          |      |
@@ -117,15 +117,15 @@
 | IO#lines                   |           |          | obsolete |
 | IO#pid                     |           |          |      |
 | IO#pos, IO#tell            |           |    o     |      |
-| IO#pos=                    |           |    o     |      |
+| IO#pos=                    |           |          |      |
 | IO#print                   |   o       |          |      |
 | IO#printf                  |   o       |          |      |
 | IO#putc                    |           |          |      |
 | IO#puts                    |   o       |          |      |
-| IO#read                    |   o       |          |      |
+| IO#read                    |   o       |    o     |      |
 | IO#read_nonblock           |           |          |      |
 | IO#readbyte                |           |          |      |
-| IO#readchar                |           |          |      |
+| IO#readchar                |           |    o     |      |
 | IO#readline                |           |          |      |
 | IO#readlines               |           |          |      |
 | IO#readpartial             |           |          |      |
@@ -141,7 +141,7 @@
 | IO#syswrite                |           |    o     |      |
 | IO#to_io                   |   o       |          |      |
 | IO#ungetbyte               |           |          |      |
-| IO#ungetc                  |           |          |      |
+| IO#ungetc                  |           |    o     |      |
 | IO#write                   |   o       |    o     |      |
 | IO#write_nonblock          |           |          |      |
 
