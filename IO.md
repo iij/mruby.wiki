@@ -85,8 +85,8 @@
 | IO#autoclose?              |           |          |      |
 | IO#binmode                 |           |          |      |
 | IO#binmode?                |           |          |      |
-| IO#bytes                   |           |          |      |
-| IO#chars                   |           |          |      |
+| IO#bytes                   |           |          | obsolete |
+| IO#chars                   |           |          | obsolete |
 | IO#clone, IO#dup           |           |          |      |
 | IO#close                   |  o        |    o     |      |
 | IO#close_on_exec=          |           |          |      |
