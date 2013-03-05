@@ -50,9 +50,9 @@ CRuby 2.0.0: http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | Method           | iij/mruby       | Memo |
 | ---------------- | --------------- | ---- |
 | #[re] #slice #slice! | o           | i |
-| #match           | o               | i |
 | #gsub #gsub!     | o               | i |
 | #index           | o               |  |
+| #match           | o               | i |
 | #rindex          | o               |  |
 | #scan            | o               | i |
 | #split           | o               | i,t |
