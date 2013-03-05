@@ -54,7 +54,7 @@ CRuby 2.0.0: http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | #index           | o               |  |
 | #match           | o               | i |
 | #rindex          | o               |  |
-| #scan            | o               | i |
+| #scan            | o               | i,t |
 | #split           | o               | i,t |
 | #sub #sub!       | o               | i,t |
 
