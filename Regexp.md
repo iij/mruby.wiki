@@ -1,5 +1,12 @@
 # Regexp
 
+## TODO
+* Regexp#match の pos のサポート
+* named capture
+* String メソッドの実装
+* $~ の類のローカル変数化
+
+
 ## やること
 1. [[Regexp Engines]]: 正規表現エンジンを比較する。バイナリサイズ、実行時サイズ、オブジェクトの生成に伴うメモリ消費の増加、速度。
 2. [[Regexp Specification]]: mruby Regexp 実装と CRuby / ISO Ruby との仕様の違いを調べる。メソッド数レベルの違いと、挙動の違い。
