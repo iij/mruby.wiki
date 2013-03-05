@@ -58,5 +58,14 @@ CRuby 2.0.0: http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | #split           | o               | i,t |
 | #sub #sub!       | o               | i,t |
 
+### Miscellaneous
+| Feature          | iij/mruby       | Memo |
+| ---------------- | --------------- | ---- |
+| /literal/        | o               | i |
+| /#{str}/         | ?               |  |
+| $~               | ?               | i |
+| $1 $2 ...        | ?               |  |
+| $& $` $'         | ?               |  |
+
 
 ## 注意点
