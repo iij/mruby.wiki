@@ -1,52 +1,49 @@
-# 正規表現の仕様調査
-
-## vs ISO Ruby
-
-## vs CRuby
-http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
+CRuby 2.0.0: http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 
 | Feature          | iij/mruby       | Memo |
 | ---------------- | --------------- | ---- |
-| オプション i, x, m | o               | |
+|                  |                 | i = in ISO Ruby, t = have a test |
+| オプション i, m    | o               | i |
+| オプション x       | o               | |
 | オプション o       | x               | |
-| **Regexp**           |                 | (t=testあり) |
-| .compile .new    | o               | t |
-| .escape .quote   | o                | t |
-| .last_match      | o               | t, ローカルスコープが難しい |
+| **Regexp**       |                 | |
+| .compile .new    | o               | i,t |
+| .escape .quote   | o               | i,t |
+| .last_match      | o               | i,t, ローカルスコープが難しい |
 | .try_convert     | x               | |
 | .union           | x               | |
-| #== #eql?        | o               | t |
-| #===             | o               | t |
-| #=~              | o               | t |
-| #casefold?       | o               | t |
+| #== #eql?        | o               | i,t |
+| #===             | o               | i,t |
+| #=~              | o               | i,t |
+| #casefold?       | o               | i,t |
 | #encoding        | x               | 後回し |
 | #fixed_encoding? | x               | 後回し |
 | #hash            | x               | |
 | #inspect         | o               | テストを足すと abort |
-| #match           | o               | t |
+| #match           | o               | i,t |
 | #named_captures  | x               | |
 | #names           | x               | |
 | #options         | o               | t? |
-| #source          | o               | |
+| #source          | o               | i |
 | #to_s            | o               | |
 | #~               | x               | |
 
 ### MatchData
 | Method           | iij/mruby       | Memo |
 | ---------------- | --------------- | ---- |
-| #[]              | o               | |
-| #begin           | o               | |
-| #captures        | o               | |
-| #end             | o               | |
-| #length #size    | o               | |
+| #[]              | o               | i |
+| #begin           | o               | i |
+| #captures        | o               | i |
+| #end             | o               | i |
+| #length #size    | o               | i |
 | #names           | x               | .regexp.names で実装できる |
-| #offset          | o               | |
-| #post_match      | o               | |
-| #pre_match       | o               | |
+| #offset          | o               | i |
+| #post_match      | o               | i |
+| #pre_match       | o               | i |
 | #regexp          | x               | easy |
-| #string          | o               | |
-| #to_a            | o               | |
-| #to_s            | o               | |
+| #string          | o               | i |
+| #to_a            | o               | i |
+| #to_s            | o               | i |
 | #values_at       | x               | #[] から容易に実装できる |
 
 
