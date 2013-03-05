@@ -9,7 +9,7 @@ CRuby 2.0.0: http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | Option o         | x               | |
 | .compile .new    | o               | i,t |
 | .escape .quote   | o               | i,t |
-| .last_match      | o               | i,t, ローカルスコープが難しい |
+| .last_match      | o               | i,t, ローカルスコープが難しい? |
 | .try_convert     | x               | |
 | .union           | x               | |
 | #== #eql?        | o               | i,t |
