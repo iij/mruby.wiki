@@ -35,3 +35,27 @@
  * EOFに達した時は EOFError を返す (IO#sysreadと同じ)
  * maxlengthは、バッファサイズ(BUF_SIZE)以下でなければならない (maxlength <= BUF_SIZE)
 
+## mode, flag もろもろ
+
+ * IO.new で指定する mode
+   * "r" や "w" など (String) ... (1)
+   * File::Constants::RDONLY など (Integer) ... (2)
+ * open(2) に渡す mode ... (3)
+ * mrubyのIO実装で条件判定に用いる flag ... (4)
+
+ * このうち、 (2) と (3) は同じ
+ * 以下のように名前を付ける
+   * modestr : "r" や "w" など
+   * modenum : open(2)に渡すmode
+   * flags   : mrubyのIO実装で条件判定に用いるflag (FMODE_XXX として mruby/ext/io.h で定義)
+
+| to\from | modestr | modenum |  flags  |
+| ------- | ------- | ------- | ------- |
+| modestr |    x    |    x    |    x    |
+| modenum |    x    |    x    |    o    |
+|  flags  |    o    |    o    |    x    |
+
+ * 実装する変換関数
+   * static int mrb_io_modestr_to_flags(mrb_state *mrb, const char *modestr)
+   * static int mrb_io_modenum_to_flags(mrb_state *mrb, int modenum)
+   * static int mrb_io_flags_to_modenum(mrb_state *mrb, int flags)
