@@ -4,8 +4,8 @@ CRuby 2.0.0: http://doc.ruby-lang.org/ja/2.0.0/class/Regexp.html
 | Feature          | iij/mruby       | Memo |
 | ---------------- | --------------- | ---- |
 |                  |                 | i = in ISO Ruby, t = have a test |
-| Option i, m      | o               | i |
-| Option x         | o               | |
+| Option i, m      | o               | i,t |
+| Option x         | o               | t|
 | Option o         | x               | |
 | .compile .new    | o               | i,t |
 | .escape .quote   | o               | i,t |
