@@ -95,10 +95,10 @@
 | IO#close_write             |           |          |      |
 | IO#closed?                 |  o        |    o     |      |
 | IO#codepoints              |           |          | obsolete |
-| IO#each_byte               |  o        |          |      |
-| IO#each_char               |           |          |      |
+| IO#each_byte               |  o        |    o     |      |
+| IO#each_char               |           |    o     |      |
 | IO#each_codepoint          |           |          |      |
-| IO#each_line               |  o        |          |      |
+| IO#each_line               |  o        |    o     |      |
 | IO#eof, IO#eof?            |           |    o     |      |
 | IO#external_encoding       |           |          |      |
 | IO#fcntl                   |           |          |      |
@@ -106,7 +106,7 @@
 | IO#fileno, IO#to_i         |           |          |      |
 | IO#flush                   |  o        |          |      |
 | IO#fsync                   |           |          |      |
-| IO#getbyte                 |           |          |      |
+| IO#getbyte                 |           |    o     |      |
 | IO#getc                    |   o       |    o     |      |
 | IO#gets                    |   o       |    o     |      |
 | IO#internal_encoding       |           |          |      |
@@ -115,19 +115,19 @@
 | IO#lineno                  |           |          |      |
 | IO#lineno=                 |           |          |      |
 | IO#lines                   |           |          | obsolete |
-| IO#pid                     |           |          |      |
+| IO#pid                     |           |    o     |      |
 | IO#pos, IO#tell            |           |    o     |      |
 | IO#pos=                    |           |    o     |      |
-| IO#print                   |   o       |          |      |
-| IO#printf                  |   o       |          |      |
+| IO#print                   |   o       |    o     |      |
+| IO#printf                  |   o       |    o     |      |
 | IO#putc                    |           |          |      |
-| IO#puts                    |   o       |          |      |
+| IO#puts                    |   o       |    o     |      |
 | IO#read                    |   o       |    o     |      |
 | IO#read_nonblock           |           |          |      |
 | IO#readbyte                |           |          |      |
 | IO#readchar                |           |    o     |      |
-| IO#readline                |           |          |      |
-| IO#readlines               |           |          |      |
+| IO#readline                |           |    o     |      |
+| IO#readlines               |           |    o     |      |
 | IO#readpartial             |           |          |      |
 | IO#reopen                  |           |          |      |
 | IO#rewind                  |           |          |      |
