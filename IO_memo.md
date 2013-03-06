@@ -59,3 +59,35 @@
    * static int mrb_io_modestr_to_flags(mrb_state *mrb, const char *modestr)
    * static int mrb_io_modenum_to_flags(mrb_state *mrb, int modenum)
    * static int mrb_io_flags_to_modenum(mrb_state *mrb, int flags)
+
+## Benchmark
+```ruby
+t1 = Time.now
+10000.times do
+  fd = IO.sysopen("AUTHORS")
+  io = IO.new(fd)
+  ary = []
+  while (line = io.gets)
+    ary << line
+  end
+  io.close
+end
+puts "#{Time.now - t1}sec"
+```
+
+ * iij/mruby ... 0.8sec
+```
+0.791858sec
+0.811675sec
+0.801481sec
+0.789567sec
+0.786906sec
+```
+ * mruby/mruby + mruby-io ... 1.8sec
+```
+1.787776sec
+1.765886sec
+1.761092sec
+1.899495sec
+1.775171sec
+```
