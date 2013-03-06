@@ -159,7 +159,7 @@
 | File.chown                  |           |          |      |
 | File.ctime                  |           |          |      |
 | File.delete, File.unlink    |   o       |   o      |      |
-| File.directory?             |           |          | FileTest |
+| File.directory?             |           |   o      | FileTest |
 | File.dirname                |   o       |   o      |      |
 | File.executable?            |           |          | FileTest |
 | File.executable_real?       |           |          | FileTest |
@@ -180,7 +180,7 @@
 | File.new, File.open         |   o       |   o      |      |
 | File.owned?                 |           |          | FileTest |
 | File.path                   |           |          |      |
-| File.pipe?                  |           |          | FileTest |
+| File.pipe?                  |           |   o      | FileTest |
 | File.readable?              |           |          | FileTest |
 | File.readable_real?         |           |          | FileTest |
 | File.readlink               |           |          |      |
@@ -190,13 +190,13 @@
 | File.setgid?                |           |          | FileTest |
 | File.setuid?                |           |          | FileTest |
 | File.size                   |   o       |   o      |      |
-| File.size?                  |           |          | FileTest |
-| File.socket?                |           |          | FileTest |
+| File.size?                  |           |   o      | FileTest |
+| File.socket?                |           |   o      | FileTest |
 | File.split                  |           |          |      |
 | File.stat                   |           |          |      |
 | File.sticky?                |           |          | FileTest |
 | File.symlink                |           |          |      |
-| File.symlink?               |           |          | FileTest |
+| File.symlink?               |           |   o      | FileTest |
 | File.truncate               |           |          |      |
 | File.umask                  |   o       |   o      |      |
 | File.utime                  |           |          |      |
@@ -204,7 +204,7 @@
 | File.world_writable?        |           |          |      |
 | File.writable?              |           |          | FileTest |
 | File.writable_real?         |           |          | FileTest |
-| File.zero?                  |           |          | FileTest |
+| File.zero?                  |           |   o      | FileTest |
 | File#atime                  |           |          |      |
 | File#chmod                  |           |          |      |
 | File#chown                  |           |          |      |
