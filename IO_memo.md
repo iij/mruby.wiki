@@ -91,3 +91,4 @@ puts "#{Time.now - t1}sec"
 1.899495sec
 1.775171sec
 ```
+ * ruby1.9.3 ... 0.3sec
