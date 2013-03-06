@@ -106,7 +106,7 @@
 | IO#fileno, IO#to_i         |           |          |      |
 | IO#flush                   |  o        |          |      |
 | IO#fsync                   |           |          |      |
-| IO#getbyte                 |           |    o     |      |
+| IO#getbyte                 |           |    o     | String#getbyte が master に入ったら書き換える |
 | IO#getc                    |   o       |    o     |      |
 | IO#gets                    |   o       |    o     |      |
 | IO#internal_encoding       |           |          |      |
