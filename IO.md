@@ -165,8 +165,8 @@
 | File.executable_real?       |           |          | FileTest |
 | File.exist?, exists?        |   o       |   o      | FileTest |
 | File.expand_path            |   o       |          |      |
-| File.extname                |           |          |      |
-| File.file?                  |           |          | FileTest |
+| File.extname                |           |   o      |      |
+| File.file?                  |           |   o      | FileTest |
 | File.fnmatch, File.fnmatch? |           |          |      |
 | File.ftype                  |           |          |      |
 | File.grpowned?              |           |          | FileTest |
