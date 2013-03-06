@@ -72,23 +72,19 @@ t1 = Time.now
   end
   io.close
 end
-puts "#{Time.now - t1}sec"
+puts "gets: #{Time.now - t1}sec"
+
+t1 = Time.now
+10000.times do
+  fd = IO.sysopen("AUTHORS")
+  io = IO.new(fd)
+  io.read
+  io.close
+end
+puts "read: #{Time.now - t1}sec"
 ```
 
  * iij/mruby ... gets: 0.8sec, read: 0.23sec
-```
-0.791858sec
-0.811675sec
-0.801481sec
-0.789567sec
-0.786906sec
-```
  * mruby/mruby + mruby-io ... gets: 1.8sec, read: 0.28sec
-```
-1.787776sec
-1.765886sec
-1.761092sec
-1.899495sec
-1.775171sec
-```
- * ruby1.9.3 ... 0.3sec
+ * ruby1.9.3 ... gets: 0.3sec, read: 0.23sec
+
