@@ -117,7 +117,7 @@
 | IO#lines                   |           |          | obsolete |
 | IO#pid                     |           |          |      |
 | IO#pos, IO#tell            |           |    o     |      |
-| IO#pos=                    |           |          |      |
+| IO#pos=                    |           |    o     |      |
 | IO#print                   |   o       |          |      |
 | IO#printf                  |   o       |          |      |
 | IO#putc                    |           |          |      |
@@ -131,7 +131,7 @@
 | IO#readpartial             |           |          |      |
 | IO#reopen                  |           |          |      |
 | IO#rewind                  |           |          |      |
-| IO#seek                    |           |          |      |
+| IO#seek                    |           |    o     |      |
 | IO#set_encoding            |           |          |      |
 | IO#stat                    |           |          |      |
 | IO#sync                    |   o       |          |      |
