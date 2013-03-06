@@ -75,7 +75,7 @@ end
 puts "#{Time.now - t1}sec"
 ```
 
- * iij/mruby ... 0.8sec
+ * iij/mruby ... gets: 0.8sec, read: 0.23sec
 ```
 0.791858sec
 0.811675sec
@@ -83,7 +83,7 @@ puts "#{Time.now - t1}sec"
 0.789567sec
 0.786906sec
 ```
- * mruby/mruby + mruby-io ... 1.8sec
+ * mruby/mruby + mruby-io ... gets: 1.8sec, read: 0.28sec
 ```
 1.787776sec
 1.765886sec
