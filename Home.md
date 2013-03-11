@@ -1,5 +1,6 @@
 ## 拡張モジュール
 - [[Dir]], [[Errno]], [[ipaddr]], [[require]], [[TLS]]
+- [[Extensions to be merged]]
 
 ## 開発参考情報
 - [[How to write a new mrbgem]] : mrbgem の書き方
