@@ -4,5 +4,6 @@
 * #uniq #-
 
 ## String
+* #% #slice!
 
 ## ...
