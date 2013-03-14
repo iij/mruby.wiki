@@ -11,3 +11,6 @@
 
 ## IPSocket
 ``#recvfrom`` はなぜかここにある。recvmsg から実装できるが、名前からして recvfrom(2) を直接使った方が良かろう。
+
+## Socket
+``.getaddrinfo`` : Addrinfo.getaddrinfo の方がまっとうで情報量も多いのでそちらを primitive にする。返り値の第2要素の「ホスト名」はアドレスが返ってきた。。。
