@@ -8,3 +8,6 @@
 ``#recv_nonblock`` : 一時的にノンブロッキングに設定する。戻す必要あり。
 
 ブロッキングの設定は外部APIには出ていない。attribute として持つ必要すらない。
+
+## IPSocket
+``#recvfrom`` はなぜかここにある。recvmsg から実装できるが、名前からして recvfrom(2) を直接使った方が良かろう。
