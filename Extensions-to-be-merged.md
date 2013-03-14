@@ -1,9 +1,30 @@
 # Extensions to be merged
 
+* 差分の調べ方(by kouki-o)
+```
+$ diff ~/(本家のmrblib)/(調べたいクラス).rb ~/(iij/mruby の iij branch の mrblib)/(調べたいクラス).rb
+```
+例
+```
+$ diff ~/mruby-mruby/mrblib/string.rb ~/mruby-iij/mrblib/string.rb
+```
+
 ## Array
-* #uniq #-
+* #uniq #uniq! #- #| #& #flatten #flatten! #flatten! #compact #compact!
 
 ## String
 * #% #slice!
+
+## Hash
+* #merge!
+
+## error.rb
+* LoadError
+
+## Numeric
+* #div
+
+## 他
+ext/file.rb ext/io.rb ext/ipaddr.rb ext/socket.rb
 
 ## ...
