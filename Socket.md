@@ -1,4 +1,8 @@
 # Socket
+
+## Addrinfo
+通常の Ruby オブジェクトにした。@sockaddr を String として持つ。
+
 ## BasicSocket
 
 .for_fd がある。fd から各子クラスのインスタンスを生成する。self->class に bless する感じか。...つまり子クラスでは fd 以外の何かを持ってはいけないということになるか?
@@ -31,5 +35,3 @@
 
 ``#sysaccept`` : 
 
-## Addrinfo
-struct addrinfo は portable なのでこれを使っておこう... と思いきや、Addrinfo.new のようにゼロから addrinfo を作るものがある。このために自分で作った struct addrinfo を freeaddrinfo() して良いかは未定義。よって freeaddrinfo() は使わない方がポータブルになる。。。
