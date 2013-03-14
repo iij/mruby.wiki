@@ -1,7 +1,7 @@
 # Socket
 ## BasicSocket
 
-.for_fd がある。fd から各子クラスのインスタンスを生成する。self->class に bless する感じか。
+.for_fd がある。fd から各子クラスのインスタンスを生成する。self->class に bless する感じか。...つまり子クラスでは fd 以外の何かを持ってはいけないということになるか?
 
 ``#initialize`` : @do_not_reverse_lookup = BasicSocket.do_not_reverse_lookup する。
 
