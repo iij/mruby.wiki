@@ -28,4 +28,4 @@
 ``#accept`` : accept(2) しつつ、sockaddr を Addrinfo のかたちで返す。
 
 ## Addrinfo
-port socktype protocol address を持つ
+struct addrinfo は portable なのでこれを使っておこう。
