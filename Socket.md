@@ -40,3 +40,4 @@ IPSocket UnixSocket が ``#addr`` を持つ。BasicSocket.getsockname を使い�
 
 ## TODO
 * 各クラスでの .for_fd はどう試したら良い?
+* BasicSocket を上から見て recv まで来た
