@@ -14,3 +14,9 @@
 
 ## Socket
 ``.getaddrinfo`` : Addrinfo.getaddrinfo の方がまっとうで情報量も多いのでそちらを primitive にする。返り値の第2要素の「ホスト名」はアドレスが返ってきた。。。
+
+``.getnameinfo`` : これはベタに書かざるを得ないか。
+
+``.ip_address_list`` : getifaddrs だろう。他になければこれで。
+
+``.new`` : socket(2) のラッパーはこれで良いか。
