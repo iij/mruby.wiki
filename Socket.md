@@ -27,5 +27,9 @@
 
 ``#accept`` : accept(2) しつつ、sockaddr を Addrinfo のかたちで返す。
 
+``recvfrom(maxlen, flags=0) -> [String, Addrinfo]``
+
+``#sysaccept`` : 
+
 ## Addrinfo
 struct addrinfo は portable なのでこれを使っておこう... と思いきや、Addrinfo.new のようにゼロから addrinfo を作るものがある。このために自分で作った struct addrinfo を freeaddrinfo() して良いかは未定義。よって freeaddrinfo() は使わない方がポータブルになる。。。
