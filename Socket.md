@@ -36,4 +36,4 @@
 ``#sysaccept`` : 
 
 ## まとめ
-IPSocket UnixSocket が ``#addr`` を持つ。
+IPSocket UnixSocket が ``#addr`` を持つ。BasicSocket.getsockname を使いつつそれぞれ実装する。
