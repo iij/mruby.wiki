@@ -26,3 +26,6 @@
 ``.unix`` : socket して connect(AF_UNIX) する。ruby で書けそう。
 
 ``#accept`` : accept(2) しつつ、sockaddr を Addrinfo のかたちで返す。
+
+## Addrinfo
+port socktype protocol address を持つ
