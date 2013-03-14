@@ -1,4 +1,10 @@
 # Socket
 ## BasicSocket
 
-.for_fd がある。
+.for_fd がある。fd から各子クラスのインスタンスを生成する。self->class に bless する感じか。
+
+``#initialize`` : @do_not_reverse_lookup = BasicSocket.do_not_reverse_lookup する。
+
+``#recv_nonblock`` : 一時的にノンブロッキングに設定する。戻す必要あり。
+
+ブロッキングの設定は外部APIには出ていない。attribute として持つ必要すらない。
