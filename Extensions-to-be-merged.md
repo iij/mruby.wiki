@@ -8,6 +8,7 @@ $ diff ~/(本家のmrblib)/(調べたいクラス).rb ~/(iij/mruby の iij branc
 ```
 $ diff ~/mruby-mruby/mrblib/string.rb ~/mruby-iij/mrblib/string.rb
 ```
+*pull-req 送る場合は test/t/ 以下のテストも忘れずに*
 
 ## Array
 * #uniq #uniq! #- #| #& #flatten #flatten! #compact #compact!
