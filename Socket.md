@@ -37,3 +37,6 @@
 
 ## まとめ
 IPSocket UnixSocket が ``#addr`` を持つ。BasicSocket.getsockname を使いつつそれぞれ実装する。
+
+## TODO
+* 各クラスでの .for_fd はどう試したら良い?
