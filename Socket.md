@@ -31,7 +31,7 @@
 
 ``#accept`` : accept(2) しつつ、sockaddr を Addrinfo のかたちで返す。
 
-``recvfrom(maxlen, flags=0) -> [String, Addrinfo]``
+``recvfrom(maxlen, flags=0) -> [String, Addrinfo]`` : IPSocket との違いは...?
 
 ``#sysaccept`` : 
 
