@@ -35,3 +35,5 @@
 
 ``#sysaccept`` : 
 
+## まとめ
+IPSocket UnixSocket が ``#addr`` を持つ。
