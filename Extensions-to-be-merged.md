@@ -10,7 +10,7 @@ $ diff ~/mruby-mruby/mrblib/string.rb ~/mruby-iij/mrblib/string.rb
 ```
 
 ## Array
-* #uniq #uniq! #- #| #& #flatten #flatten! #flatten! #compact #compact!
+* #uniq #uniq! #- #| #& #flatten #flatten! #compact #compact!
 
 ## String
 * #% #slice!
