@@ -19,4 +19,10 @@
 
 ``.ip_address_list`` : getifaddrs だろう。他になければこれで。
 
-``.new`` : socket(2) のラッパーはこれで良いか。
+``.new`` : socket(2) のラッパーはこれで良いか。fd = socket(2); super(fd, "rw"); て感じか。
+
+``.tcp`` : やることは TCPSocket.new とまったく同じだが、返すものが Socket のインスタンスだというところだけ違う(!)。
+
+``.unix`` : socket して connect(AF_UNIX) する。ruby で書けそう。
+
+``#accept`` : accept(2) しつつ、sockaddr を Addrinfo のかたちで返す。
