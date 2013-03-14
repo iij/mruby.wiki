@@ -88,3 +88,12 @@ puts "read: #{Time.now - t1}sec"
  * mruby/mruby + mruby-io ... gets: 1.8sec, read: 0.28sec
  * ruby1.9.3 ... gets: 0.3sec, read: 0.23sec
 
+
+### リファクタリング前後での比較 @ imac
+
+| repo | gets | read |
+| ---- | ---- | ---- |
+| iij/mruby | 1.401791sec | 0.186041sec |
+| mruby-io before | 1.695227sec | 0.283898sec |
+| mruby-io after  | 0.778406sec | 0.249566sec |
+| ruby1.9.3 | 0.287875sec | 0.258772sec |
