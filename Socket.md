@@ -45,4 +45,4 @@ IPSocket UnixSocket が ``#addr`` を持つ。BasicSocket.getsockname を使い�
 ## TODO
 * 各クラスでの .for_fd はどう試したら良い?
 * recvmsg/sendmsg は後回し
-* BasicSocket 完了。次 IPSocket。
+* BasicSocket 完了。IPSocket 完了。次 TCPSocket。
