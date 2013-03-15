@@ -14,6 +14,8 @@
 ブロッキングの設定は外部APIには出ていない。attribute として持つ必要すらない。
 
 ## IPSocket
+Addrinfo に依存している。
+
 ``#recvfrom`` はなぜかここにある。recvmsg から実装できるが、名前からして recvfrom(2) を直接使った方が良かろう。
 
 ## Socket
