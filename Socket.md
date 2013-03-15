@@ -14,9 +14,8 @@
 ブロッキングの設定は外部APIには出ていない。attribute として持つ必要すらない。
 
 ## IPSocket
-Addrinfo に依存している。
-
-``#recvfrom`` はなぜかここにある。recvmsg から実装できるが、名前からして recvfrom(2) を直接使った方が良かろう。
+``#addr`` ``#peeraddr`` ``.getaddress`` は Addrinfo に依存している。
+``#recvfrom`` は Socket に依存している。
 
 ## Socket
 ``.getaddrinfo`` : Addrinfo.getaddrinfo の方がまっとうで情報量も多いのでそちらを primitive にする。返り値の第2要素の「ホスト名」はアドレスが返ってきた。。。
