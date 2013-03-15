@@ -13,6 +13,9 @@
 
 ブロッキングの設定は外部APIには出ていない。attribute として持つ必要すらない。
 
+``IPsocket#recvfrom`` と ``Socket#recvfrom`` の実装を共通化するため ``#_recvfrom`` を作った。
+返り値は ``[ data, sockaddr ]]``。
+
 ## IPSocket
 ``#addr`` ``#peeraddr`` ``.getaddress`` は Addrinfo に依存している。
 ``#recvfrom`` は Socket に依存している。
