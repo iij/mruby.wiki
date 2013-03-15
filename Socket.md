@@ -18,7 +18,7 @@
 
 ## IPSocket
 ``#addr`` ``#peeraddr`` ``.getaddress`` は Addrinfo に依存している。
-``#recvfrom`` は Socket に依存している。
+``#recvfrom`` は BasicSocket の ``#_recvfrom`` を使った。
 
 ## Socket
 ``.getaddrinfo`` : Addrinfo.getaddrinfo の方がまっとうで情報量も多いのでそちらを primitive にする。返り値の第2要素の「ホスト名」はアドレスが返ってきた。。。
@@ -35,7 +35,7 @@
 
 ``#accept`` : accept(2) しつつ、sockaddr を Addrinfo のかたちで返す。
 
-``recvfrom(maxlen, flags=0) -> [String, Addrinfo]`` : IPSocket との違いは...?
+``#recvfrom`` は BasicSocket の ``#_recvfrom`` を使う。
 
 ``#sysaccept`` : 
 
