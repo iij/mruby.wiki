@@ -20,6 +20,9 @@
 ``#addr`` ``#peeraddr`` ``.getaddress`` は Addrinfo に依存している。
 ``#recvfrom`` は BasicSocket の ``#_recvfrom`` を使った。
 
+## TCPSocket
+``.gethostbyname`` : なぜここにあるんだろう?
+
 ## Socket
 ``.getaddrinfo`` : Addrinfo.getaddrinfo の方がまっとうで情報量も多いのでそちらを primitive にする。返り値の第2要素の「ホスト名」はアドレスが返ってきた。。。
 
