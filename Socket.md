@@ -45,6 +45,9 @@
 ## まとめ
 IPSocket UnixSocket が ``#addr`` を持つ。BasicSocket.getsockname を使いつつそれぞれ実装する。
 
+## 仕様
+* CRuby の Socket.sockaddr_un は sun_len をセットしない。mruby でも同様とする。
+
 ## TODO
 * 各クラスでの .for_fd はどう試したら良い?
 * recvmsg/sendmsg は後回し
