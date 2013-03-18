@@ -52,4 +52,5 @@ IPSocket UnixSocket が ``#addr`` を持つ。BasicSocket.getsockname を使い�
 * 各クラスでの .for_fd はどう試したら良い?
 * recvmsg/sendmsg は後回し
 * gethostbyname は後回し。そもそも obsolete な API なので実装したくない。
+* mrb_str_new... が struct sockaddr にキャストできるポインタを返すことを仮定している。これをポータブルにやる方法はあるのか...?
 * BasicSocket 完了。IPSocket 完了。TCPSocket 完了。TCPServer 完了。UDPSocket へ。
