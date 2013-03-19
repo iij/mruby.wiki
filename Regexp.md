@@ -48,3 +48,29 @@ parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコン
 ## 要検討事項
 * $1... はいくつまでサポートするか?
 * pcre_malloc / pcre_free の置き換え
+
+## ベンチマーク
+### コマンド
+/usr/bin/time -f "%M kb" ../mruby-iij/bin/mruby bench_regex.rb
+
+### ソースコード
+```ruby
+test = 0
+t1 = Time.now
+100.times {
+  10000.times {
+    test += 1
+    re = Regexp.new(test.to_s)
+    e = re.match(test.to_s)
+  }
+  GC.start
+}
+puts "Regexp #{Time.now - t1} sec"
+```
+
+### 結果
+| repo | time | memory |
+| ---- | ---- | ---- |
+| iij/mruby | Regexp 45.655449 sec | 3164 kb |
+| mruby-support-regexp | 10.551873 sec |1760 kb|
+| ruby1.9.3 |  |
