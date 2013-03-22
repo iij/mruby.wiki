@@ -170,6 +170,6 @@ puts "Regexp #{Time.now - t1} sec"
 ### 結果
 | repo | time | memory |
 | ---- | ---- | ---- |
-| iij/mruby | Regexp 45.655449 sec | 3164 kb |
+| iij/mruby | 45.655449 sec | 3164 kb |
 | mruby-support-regexp | 10.551873 sec |1760 kb|
-| ruby1.9.3 |  |
+| ruby1.9.3 |  3.325488378 sec | 6160 kb |
