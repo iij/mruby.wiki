@@ -11,7 +11,7 @@
 BEFORE_MRUBY="${HOME}/work/mruby-iij/bin/mruby"
 AFTER_MRUBY="${HOME}/work/iij-mruby/bin/mruby"
 TIME_CMD="/usr/bin/time -f %Mkb"
-COUNT_LIST="3000 5000 10000 15000 20000 50000 100000 1000000"
+COUNT_LIST="3000 5000 10000 15000 20000 50000 100000"
 
 printf "|%010s|%010s|%010s|\n" count before after
 printf "|-----------|-----------|-----------|\n"
