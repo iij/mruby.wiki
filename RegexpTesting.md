@@ -1,5 +1,9 @@
-
 ## テスト
+### 何を確認したいの?
+* iij/mruby iij と比較してデグレードが発生しないこと
+  * メモリリークをしていないこと
+  * 大量のオブジェクト生成時、大量のテキストマッチング時に異常が発生しないこと
+
 ### オブジェクトを単体で作るケース
 ``` sh
 #!/bin/sh
@@ -9,6 +13,9 @@ AFTER_MRUBY="${HOME}/work/iij-mruby/bin/mruby"
 TIME_CMD="/usr/bin/time -f %Mkb"
 COUNT_LIST="3000 5000 10000 15000 20000 50000 100000 1000000"
 
+printf "|%010s|%010s|%010s|\n" count before after
+printf "|---|---|---|\n"
+
 for count in $COUNT_LIST
 do
   # generate
@@ -16,20 +23,44 @@ do
 test = /abc/
 $count.times{
   test =~ "abc"
+  GC.start
 }
 EOS
 
   # run
-  echo -n "$count (before)\t:"; ${TIME_CMD} ${BEFORE_MRUBY} $count.rb
-  echo -n "$count (after)\t:"; ${TIME_CMD} ${AFTER_MRUBY} $count.rb
+  BEFORE=`${TIME_CMD} ${BEFORE_MRUBY} $count.rb 2>&1`
+  AFTER=`${TIME_CMD} ${AFTER_MRUBY} $count.rb 2>&1`
+
+  printf "|%010s|%010s|%010s|\n" $count $BEFORE $AFTER
 
   # cleanup
   rm $count.rb
-  echo "-----------------------------------"
 done
 ```
 
+* 結果
+|     count|    before|     after|
+|---|---|---|
+|      3000|    2552kb|    1368kb|
+|      5000|    2552kb|    1368kb|
+|     10000|    2552kb|    1364kb|
+|     15000|    2560kb|    1364kb|
+|     20000|    2552kb|    1364kb|
+|     50000|    2552kb|    1364kb|
+|    100000|    2552kb|    1368kb|
+
+
 ### 大量のオブジェクトを生成して GC で回収させるケース
+* ソースコード
+
+``` sh
+```
+
+* 結果
+```
+
+```
+
 ### それなりのサイズのテキストを用意して、1/2 くらいマッチするケース
 
 ## ベンチマーク
