@@ -1,42 +1,13 @@
-## テスト
+
+## メモリ周りのテスト
 ### 何を確認したいの?
 * iij/mruby iij と比較してデグレードが発生しないこと
   * メモリリークをしていないこと
   * 大量のオブジェクト生成時、大量のテキストマッチング時に異常が発生しないこと
 
 ### オブジェクトを単体で作って、マッチさせて GC に回収させる
-``` sh
-#!/bin/sh
-
-BEFORE_MRUBY="${HOME}/work/mruby-iij/bin/mruby"
-AFTER_MRUBY="${HOME}/work/iij-mruby/bin/mruby"
-TIME_CMD="/usr/bin/time -f %Mkb"
-COUNT_LIST="3000 5000 10000 15000 20000 50000 100000"
-
-printf "|%010s|%010s|%010s|\n" count before after
-printf "|-----------|-----------|-----------|\n"
-
-for count in $COUNT_LIST
-do
-  # generate
-  cat << EOS >> $count.rb
-test = /abc/
-$count.times{
-  test =~ "abc"
-  GC.start
-}
-EOS
-
-  # run
-  BEFORE=`${TIME_CMD} ${BEFORE_MRUBY} $count.rb 2>&1`
-  AFTER=`${TIME_CMD} ${AFTER_MRUBY} $count.rb 2>&1`
-
-  printf "|%010s|%010s|%010s|\n" $count $BEFORE $AFTER
-
-  # cleanup
-  rm $count.rb
-done
-```
+* ソースコード
+https://gist.github.com/kouki-o-iij/5219429
 
 * 結果
 
@@ -52,37 +23,7 @@ done
 
 ### 大量のオブジェクトを生成して GC で回収させるケース
 * ソースコード
-
-``` sh
-BEFORE_MRUBY="${HOME}/work/mruby-iij/bin/mruby"
-AFTER_MRUBY="${HOME}/work/iij-mruby/bin/mruby"
-TIME_CMD="/usr/bin/time -f %Mkb"
-COUNT_LIST="3000 5000 10000 15000 20000 50000 100000"
-
-printf "|%010s|%010s|%010s|\n" count before after
-printf "|----------|----------|----------|\n"
-
-for count in $COUNT_LIST
-do
-  # generate
-  cat << EOS >> $count.rb
-$count.times{
-  test = /abc$count/
-  test =~ "abc$count"
-  GC.start
-}
-EOS
-
-  # run
-  BEFORE=`${TIME_CMD} ${BEFORE_MRUBY} $count.rb 2>&1`
-  AFTER=`${TIME_CMD} ${AFTER_MRUBY} $count.rb 2>&1`
-
-  printf "|%010s|%010s|%010s|\n" $count $BEFORE $AFTER
-
-  # cleanup
-  rm $count.rb
-done
-```
+https://gist.github.com/kouki-o-iij/5219431
 
 * 結果
 
@@ -103,38 +44,7 @@ done
 * alice.txt 総行数: 3598
 * (the|The)マッチ行数: 1555
 * ソースコード
-
-``` sh
-BEFORE_MRUBY="${HOME}/work/mruby-iij/bin/mruby"
-AFTER_MRUBY="${HOME}/work/iij-mruby/bin/mruby"
-TIME_CMD="/usr/bin/time -f %Mkb"
-COUNT_LIST="3000 5000 10000 15000 20000 50000 100000"
-
-printf "|%010s|%010s|%010s|\n" count before after
-printf "|----------|----------|----------|\n"
-
-for count in $COUNT_LIST
-do
-  # generate
-  cat << EOS >> $count.rb
-File.open("alice.txt") { |f|
-  f.each_line { |line|
-    / the / =~ line
-    GC.start
-  }
-}
-EOS
-
-  # run
-  BEFORE=`${TIME_CMD} ${BEFORE_MRUBY} $count.rb 2>&1`
-  AFTER=`${TIME_CMD} ${AFTER_MRUBY} $count.rb 2>&1`
-
-  printf "|%010s|%010s|%010s|\n" $count $BEFORE $AFTER
-
-  # cleanup
-  rm $count.rb
-done
-```
+https://gist.github.com/kouki-o-iij/5219432
 
 * 結果
 
@@ -173,3 +83,6 @@ puts "Regexp #{Time.now - t1} sec"
 | iij/mruby | 45.655449 sec | 3164 kb |
 | mruby-support-regexp | 10.551873 sec |1760 kb|
 | ruby1.9.3 |  3.325488378 sec | 6160 kb |
+
+
+## 速度面でのテスト
