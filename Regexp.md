@@ -49,6 +49,12 @@ parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコン
 * $1... はいくつまでサポートするか?
 * pcre_malloc / pcre_free の置き換え
 
+
+## mrbgem 化
+* mruby 本家へ escape 処理の pull-req(Done)
+* regexp のテスト
+* mrbgem 化
+
 ## ベンチマーク
 ### コマンド
 /usr/bin/time -f "%M kb" ../mruby-iij/bin/mruby bench_regex.rb
