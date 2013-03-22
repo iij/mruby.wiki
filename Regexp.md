@@ -57,7 +57,7 @@ parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコン
 
 ## テスト
 ### オブジェクトを単体で作るケース
-```
+``` sh
 #!/bin/sh
 
 BEFORE_MRUBY="${HOME}/work/mruby-iij/bin/mruby"
