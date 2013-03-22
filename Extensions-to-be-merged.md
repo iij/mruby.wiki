@@ -12,6 +12,7 @@ $ diff ~/mruby-mruby/mrblib/string.rb ~/mruby-iij/mrblib/string.rb
 
 ## Array
 * #uniq #uniq! #- #| #& #flatten #flatten! #compact #compact!
+  * https://github.com/mruby/mruby/pull/1044
 
 ## String
 * #% #slice!
