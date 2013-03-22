@@ -56,4 +56,4 @@ parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコン
 * mrbgem 化
 
 ## テスト
-* [このページに設置](https://github.com/iij/mruby/wiki/Regexp)
+* [このページに設置](https://github.com/iij/mruby/wiki/RegexpTesting)
