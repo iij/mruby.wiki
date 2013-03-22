@@ -55,6 +55,39 @@ parse.y は "Regexp.compile(restr, optstr)" 相当のバイトコードにコン
 * regexp のテスト
 * mrbgem 化
 
+## テスト
+### オブジェクトを単体で作るケース
+```
+#!/bin/sh
+
+BEFORE_MRUBY="${HOME}/work/mruby-iij/bin/mruby"
+AFTER_MRUBY="${HOME}/work/iij-mruby/bin/mruby"
+TIME_CMD="/usr/bin/time -f %Mkb"
+COUNT_LIST="3000 5000 10000 15000 20000 50000 100000 1000000"
+
+for count in $COUNT_LIST
+do
+  # generate
+  cat << EOS >> $count.rb
+test = /abc/
+$count.times{
+  test =~ "abc"
+}
+EOS
+
+  # run
+  echo -n "$count (before)\t:"; ${TIME_CMD} ${BEFORE_MRUBY} $count.rb
+  echo -n "$count (after)\t:"; ${TIME_CMD} ${AFTER_MRUBY} $count.rb
+
+  # cleanup
+  rm $count.rb
+  echo "-----------------------------------"
+done
+```
+
+### 大量のオブジェクトを生成して GC で回収させるケース
+### それなりのサイズのテキストを用意して、1/2 くらいマッチするケース
+
 ## ベンチマーク
 ### コマンド
 /usr/bin/time -f "%M kb" ../mruby-iij/bin/mruby bench_regex.rb
