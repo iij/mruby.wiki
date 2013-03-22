@@ -19,6 +19,7 @@ $ diff ~/mruby-mruby/mrblib/string.rb ~/mruby-iij/mrblib/string.rb
 
 ## Hash
 * #merge!
+  * https://github.com/mruby/mruby/pull/1045
 
 ## error.rb
 * LoadError
