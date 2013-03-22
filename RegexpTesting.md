@@ -1,4 +1,3 @@
-
 ## メモリ周りのテスト
 ### 何を確認したいの?
 * iij/mruby iij と比較してデグレードが発生しないこと
@@ -6,10 +5,6 @@
   * 大量のオブジェクト生成時、大量のテキストマッチング時に異常が発生しないこと
 
 ### オブジェクトを単体で作って、マッチさせて GC に回収させる
-* ソースコード
-https://gist.github.com/kouki-o-iij/5219429
-
-* 結果
 
 |     count|    before|     after|
 |----------|----------|----------|
@@ -21,11 +16,10 @@ https://gist.github.com/kouki-o-iij/5219429
 |     50000|    2552kb|    1368kb|
 |    100000|    2552kb|    1368kb|
 
-### 大量のオブジェクトを生成して GC で回収させるケース
 * ソースコード
-https://gist.github.com/kouki-o-iij/5219431
+  * https://gist.github.com/kouki-o-iij/5219429
 
-* 結果
+### 大量のオブジェクトを生成して GC で回収させるケース
 
 |     count|    before|     after|
 |----------|----------|----------|
@@ -37,16 +31,11 @@ https://gist.github.com/kouki-o-iij/5219431
 |     50000|    2556kb|    1368kb|
 |    100000|    2556kb|    1364kb|
 
+* ソースコード
+  * https://gist.github.com/kouki-o-iij/5219431
+
 
 ### それなりのサイズのテキストを用意して、1/2 くらいマッチするケース
-* iij/mruby mruby-support-regexp の File は mruby-support-io を利用
-* alice.txt は ここから取得(http://gaia.cs.umass.edu/wireshark-labs/alice.txt)
-* alice.txt 総行数: 3598
-* (the|The)マッチ行数: 1555
-* ソースコード
-https://gist.github.com/kouki-o-iij/5219432
-
-* 結果
 
 |     count|    before|     after|
 |----------|----------|----------|
@@ -57,6 +46,13 @@ https://gist.github.com/kouki-o-iij/5219432
 |     20000|    2640kb|    1480kb|
 |     50000|    2640kb|    1480kb|
 |    100000|    2640kb|    1476kb|
+
+* iij/mruby mruby-support-regexp の File は mruby-support-io を利用
+* alice.txt は ここから取得(http://gaia.cs.umass.edu/wireshark-labs/alice.txt)
+* alice.txt 総行数: 3598
+* (the|The)マッチ行数: 1555
+* ソースコード
+  * https://gist.github.com/kouki-o-iij/5219432
 
 ## ベンチマーク
 ### コマンド
