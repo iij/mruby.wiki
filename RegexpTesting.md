@@ -54,12 +54,48 @@ done
 * ソースコード
 
 ``` sh
+BEFORE_MRUBY="${HOME}/work/mruby-iij/bin/mruby"
+AFTER_MRUBY="${HOME}/work/iij-mruby/bin/mruby"
+TIME_CMD="/usr/bin/time -f %Mkb"
+COUNT_LIST="3000 5000 10000 15000 20000 50000 100000"
+
+printf "|%010s|%010s|%010s|\n" count before after
+printf "|----------|----------|----------|\n"
+
+for count in $COUNT_LIST
+do
+  # generate
+  cat << EOS >> $count.rb
+$count.times{
+  test = /abc$count/
+  test =~ "abc$count"
+  GC.start
+}
+EOS
+
+  # run
+  BEFORE=`${TIME_CMD} ${BEFORE_MRUBY} $count.rb 2>&1`
+  AFTER=`${TIME_CMD} ${AFTER_MRUBY} $count.rb 2>&1`
+
+  printf "|%010s|%010s|%010s|\n" $count $BEFORE $AFTER
+
+  # cleanup
+  rm $count.rb
+done
 ```
 
 * 結果
-```
 
-```
+|     count|    before|     after|
+|----------|----------|----------|
+|      3000|    2556kb|    1364kb|
+|      5000|    2556kb|    1368kb|
+|     10000|    2552kb|    1364kb|
+|     15000|    2556kb|    1368kb|
+|     20000|    2556kb|    1368kb|
+|     50000|    2556kb|    1368kb|
+|    100000|    2556kb|    1364kb|
+
 
 ### それなりのサイズのテキストを用意して、1/2 くらいマッチするケース
 
