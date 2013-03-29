@@ -21,3 +21,11 @@ GC から呼ばれているタイミングでそんな複雑な処理をして�
   * が、configure が必要か...
 * file.c は NUL 文字対策の見直しが必要そう。ぱっと見で、mrb_file_size は大丈夫?
 * flock が無くなってる
+* バグ?
+```
+% bin/mruby -e 'IO.open("/etc/myname"){|f| p f.read}'
+trace:
+        [0] -e:1
+-e:1: can't convert String into Integer (TypeError)
+zsh: segmentation fault (core dumped)  bin/mruby -e 'IO.open("/etc/myname"){|f| p f.read}'
+```
