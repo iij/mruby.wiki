@@ -4,7 +4,7 @@ Socket クラスを作っていて思った IO クラスの直したいところ
 * File::Constants で値をベタ書きしているのを直す
   * http://doc.ruby-lang.org/ja/2.0.0/class/File=3a=3aConstants.html
   * LOCK_* は直した
-  * open の引数の RDONLY 等は要確認。たぶん一致させないといけない。
+  * open の引数の RDONLY 等は... LOCK_ 同様 C から作る。
 * mrb_io_wrap は短い上に一カ所でしか使われていないので消したい
 * io_open も同様
 * mrb_io_init も同じく
@@ -33,3 +33,4 @@ trace:
 zsh: segmentation fault (core dumped)  bin/mruby -e 'IO.open("/etc/myname"){|f| p f.read}'
 ```
 * include/.../io.h 消せるのでは?
+* FMODE_READABLE とかは消す
