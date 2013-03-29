@@ -1,8 +1,10 @@
 Socket クラスを作っていて思った IO クラスの直したいところ
 
 ## 先に直しておきたいもの
-* File::Constants で値をベタ書きしているのは大丈夫? C的な値はプラットホーム依存のはずだけど。
-  * LOCK_SH 等は file.c で定義されたものが上書きされてしまっている...?
+* File::Constants で値をベタ書きしているのを直す
+  * http://doc.ruby-lang.org/ja/2.0.0/class/File=3a=3aConstants.html
+  * LOCK_* は直した
+  * open の引数の RDONLY 等は要確認。たぶん一致させないといけない。
 * mrb_io_wrap は短い上に一カ所でしか使われていないので消したい
 * io_open も同様
 * mrb_io_init も同じく
