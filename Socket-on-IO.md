@@ -29,3 +29,4 @@ trace:
 -e:1: can't convert String into Integer (TypeError)
 zsh: segmentation fault (core dumped)  bin/mruby -e 'IO.open("/etc/myname"){|f| p f.read}'
 ```
+* include/.../io.h 消せるのでは?
