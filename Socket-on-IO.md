@@ -20,3 +20,4 @@ GC から呼ばれているタイミングでそんな複雑な処理をして�
 * NOFILE は危険。あれば closefrom() を使うなりしたい。
   * が、configure が必要か...
 * file.c は NUL 文字対策の見直しが必要そう。ぱっと見で、mrb_file_size は大丈夫?
+* flock が無くなってる
