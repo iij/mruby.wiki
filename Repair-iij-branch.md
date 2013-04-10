@@ -332,7 +332,7 @@ Automatic merge failed; fix conflicts and then commit the result.
         src/regexec.c
         src/regint.h
         src/regparse.c
-        src/string.c
+        src/string.c (->tsahara)
 * aki-mochi
         src/variable.c (->tsahara)
         tasks/toolchains/gcc.rake
