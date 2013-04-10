@@ -7,7 +7,6 @@
 
 ## 開発参考情報
 - [[How to write a new mrbgem]] : mrbgem の書き方
-- [[How to write a new extension]] : 拡張モジュールの書き方
 - [[Pitfalls]] : mruby 開発の落とし穴
 - [[Tips]] : mruby 開発のヒント
 
