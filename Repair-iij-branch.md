@@ -335,10 +335,10 @@ Automatic merge failed; fix conflicts and then commit the result.
         src/string.c
 * aki-mochi
         src/variable.c (->tsahara)
-        tasks/toolchains/gcc.rake 
+        tasks/toolchains/gcc.rake
         test/assert.rb (->yumiyama)
         test/mrbtest.rake
-        test/t/exception.rb
+        test/t/exception.rb (->yumiyama)
         test/t/string.rb
         tools/mrbc/mrbc.c
         tools/mruby/mruby.c
