@@ -298,3 +298,48 @@ Automatic merge failed; fix conflicts and then commit the result.
 #       both modified:      tools/mruby/mruby.c
 #
 ```
+
+```
+* tsahara
+    Conflicts:
+        .gitignore
+        README.md
+        Rakefile
+        build_config.rb
+        include/mrbconf.h
+        include/mruby.h
+        include/mruby/class.h
+        include/mruby/compile.h
+        include/mruby/dump.h
+        include/mruby/string.h
+* yumiyama
+        mrblib/init_mrblib.c
+        mrblib/string.rb
+        src/codegen.c
+        src/dump.c
+        src/encoding.h
+        src/error.h
+        src/gc.c
+        src/load.c
+        src/node.h
+* kouki-o
+        src/object.c
+        src/parse.y
+        src/re.c
+        src/re.h
+        src/regcomp.c
+        src/regenc.c
+        src/regexec.c
+        src/regint.h
+        src/regparse.c
+        src/string.c
+* aki-mochi
+        src/variable.c
+        tasks/toolchains/gcc.rake
+        test/assert.rb
+        test/mrbtest.rake
+        test/t/exception.rb
+        test/t/string.rb
+        tools/mrbc/mrbc.c
+        tools/mruby/mruby.c
+```
