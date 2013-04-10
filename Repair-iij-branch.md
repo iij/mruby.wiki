@@ -334,9 +334,9 @@ Automatic merge failed; fix conflicts and then commit the result.
         src/regparse.c
         src/string.c
 * aki-mochi
-        src/variable.c
-        tasks/toolchains/gcc.rake
-        test/assert.rb
+        src/variable.c (->tsahara)
+        tasks/toolchains/gcc.rake 
+        test/assert.rb (->yumiyama)
         test/mrbtest.rake
         test/t/exception.rb
         test/t/string.rb
