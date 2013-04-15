@@ -1,4 +1,4 @@
-(汎例: i = (整数値), I = irep, Rn = R1, 2, ...)
+**汎例: i = (整数値), I = irep, Rn = R1, 2, ...**
 
 OP  | Arguments | Description
 --- | --------- | -----------
