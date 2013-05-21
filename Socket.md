@@ -53,3 +53,4 @@ IPSocket UnixSocket が ``#addr`` を持つ。BasicSocket.getsockname を使い�
 * recvmsg/sendmsg は後回し。Socket::AncillaryData も。
 * gethostbyname は後回し。そもそも obsolete な API なので実装したくない。
 * mrb_str_new... が struct sockaddr にキャストできるポインタを返すことを仮定している。これをポータブルにやる方法はあるのか...?
+* _lastai ハックをきれいにするには、getaddrinfo の戻りを格納するだけのために tt_data オブジェクトを作るしかないだろう。
