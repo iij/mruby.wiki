@@ -1,20 +1,43 @@
+mruby プログラムの制御フローはたくさんのスタックで実現されている。
+このページではそれらのスタックについてまとめる。
+
+mruby には、いわゆる「スタック」のように実行フローを制御する構造は 5つある。
+
+1. Stack
+2. Callinfo
+3. Rescue
+4. Ensure
+5. C スタック
+
+以降、これらを順に見てゆく。
+
+## スタック
 - mrb->stbase がスタックのベース。上方伸張。
 - mrb->stack が現在の SP っぽい。ポインタ。
 - mrb->stackidx が mrb->stack のインデックス。
 
-mruby コマンドのバックトレースは、Ruby プログラム内でキャッチされない例外が発生した時に表示される。
-mruby.c に戻ってきたところで mrb->exc からたどって表示している。
 
-メソッドが call される時は... callinfo ci を作って cipush する。
-cipush() は mrb->ci に積む。mruby に戻ってきた時は cibase=ci
-なのは妥当だろう。ciend はどこまで伸びている?
 
-## 5つのスタック
-- Stack (stack, stbase, stend)
-- Callinfo (ci, cibase, ciend)
-- Rescue (rescue)
-- Ensure (ensure)
-- C Stack (setjmp&longjmp)
+mrb->stack は irep ブロック単位で確保される。
+Ruby メソッド実行中は mrb->stack[0] = R0, mrb->stack[1] = R1 である。 
+ブロックごとに、irep->nregs + 2 が確保される。
+ここで ci->argc < irep->nregs となる場合があることに注意。
+argc より多く余分に確保されたスタック領域は、ローカル変数として使われる。
+
+|offset|count|value|description|
+|------|-----|-----|-----------|
+|argc+1|1|blk|メソッドがブロック付きで呼ばれた場合はそのブロック。そうでなければ nil。|
+|argc|argc|argv[argc-1]|引数。|
+|...|~|...|~|
+|2|~|argv[1]|~|
+|1|~|argv[0]|~|
+|0|1|self|メソッドのレシーバオブジェクト。|
+
+スタックはふつうは mrb->stbase からの配列だが、別途 mrb_malloc で確保される領域がスタックとして使われることもあることに注意。
+つまり mruby の「スタック」は一本ではない。
+
+
+
 
 ##  コールスタック
 ```C
@@ -47,25 +70,6 @@ cipush() は mrb->ci に積む。mruby に戻ってきた時は cibase=ci
 - cipop
   - 基本的に ciidx を戻すだけ。ただし ci->env がある場合は...
 
-## スタック
-mrb->stack は irep ブロック単位で確保される。
-Ruby メソッド実行中は mrb->stack[0] = R0, mrb->stack[1] = R1 である。 
-ブロックごとに、irep->nregs + 2 が確保される。
-ここで ci->argc < irep->nregs となる場合があることに注意。
-argc より多く余分に確保されたスタック領域は、ローカル変数として使われる。
-
-|offset|count|value|description|
-|------|-----|-----|-----------|
-|argc+1|1|blk|メソッドがブロック付きで呼ばれた場合はそのブロック。そうでなければ nil。|
-|argc|argc|argv[argc-1]|引数。|
-|...|~|...|~|
-|2|~|argv[1]|~|
-|1|~|argv[0]|~|
-|0|1|self|メソッドのレシーバオブジェクト。|
-
-スタックはふつうは mrb->stbase からの配列だが、別途 mrb_malloc で確保される領域がスタックとして使われることもあることに注意。
-つまり mruby の「スタック」は一本ではない。
-
 ## REnv : 環境
 include/mruby/proc.h の struc REnv 。
 ```C
@@ -91,3 +95,11 @@ rescue ブロックは begin ブロックと同一の irep 内にコンパイル
 ## Ensure
 ensure ブロックは別 irep としてコンパイルされる。
 したがって ensure 内から同一 begin ブロック内のローカル変数を参照する場合は OP_GETUPVAR/OP_SETUPVAR を使う必要がある。
+
+## メモ
+mruby コマンドのバックトレースは、Ruby プログラム内でキャッチされない例外が発生した時に表示される。
+mruby.c に戻ってきたところで mrb->exc からたどって表示している。
+
+メソッドが call される時は... callinfo ci を作って cipush する。
+cipush() は mrb->ci に積む。mruby に戻ってきた時は cibase=ci
+なのは妥当だろう。ciend はどこまで伸びている?
