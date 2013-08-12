@@ -22,8 +22,6 @@ mruby VM はこの "stack" 上の領域をそのままレジスタとしてア�
 ``stbase`` がスタック領域のベース。上方伸張で ``stend`` が上限(``*stend`` はスタックの外のひとつ上のアドレスを示す)。
 
 
-
-
 mrb->stack は irep ブロック単位で確保される。
 Ruby メソッド実行中は mrb->stack[0] = R0, mrb->stack[1] = R1 である。 
 ブロックごとに、irep->nregs + 2 が確保される。
@@ -45,7 +43,7 @@ argc より多く余分に確保されたスタック領域は、ローカル変
 
 
 
-##  コールスタック
+## Callinfo : メソッドからのリターンを実現するためのコールスタック
 ```C
  typedef struct {
    mrb_sym mid;
