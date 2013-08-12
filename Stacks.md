@@ -1,0 +1,93 @@
+- mrb->stbase がスタックのベース。上方伸張。
+- mrb->stack が現在の SP っぽい。ポインタ。
+- mrb->stackidx が mrb->stack のインデックス。
+
+mruby コマンドのバックトレースは、Ruby プログラム内でキャッチされない例外が発生した時に表示される。
+mruby.c に戻ってきたところで mrb->exc からたどって表示している。
+
+メソッドが call される時は... callinfo ci を作って cipush する。
+cipush() は mrb->ci に積む。mruby に戻ってきた時は cibase=ci
+なのは妥当だろう。ciend はどこまで伸びている?
+
+## 5つのスタック
+- Stack (stack, stbase, stend)
+- Callinfo (ci, cibase, ciend)
+- Rescue (rescue)
+- Ensure (ensure)
+- C Stack (setjmp&longjmp)
+
+##  コールスタック
+```C
+ typedef struct {
+   mrb_sym mid;
+   struct RProc *proc;
+   int stackidx;
+   int nregs;
+   int argc;
+   mrb_code *pc;
+   int acc;
+   struct RClass *target_class;
+   int ridx;
+   int eidx;
+   struct REnv *env;
+ } mrb_callinfo;
+```
+
+- メンバ
+  - mid : メソッドのシンボル mrb_sym
+  - proc
+  - stackidx >= 0 : 呼び出し元に戻る時に stack を復帰するためのインデックス。caller の mrb->stack - mrb->stbase.
+  - nregs : 最小2。callee の irep の nregs + 2. callee が cfunc の場合は argc + 2. cfunc はローカル変数領域を必要としないから。
+  - argc : -1 もありえるが、ふつうのメソッド呼び出しの時は -1 はありえない。
+  - acc
+  - ridx: rescue スタックのインデックス。rescue 付きの begin がある度に OP_ONERR で積まれてゆく。OP_POPERR で戻る。
+  - env : 環境。初期値は NULL。
+- cipush
+  - cipush は callinfo のメンバのうち nregs=2, eidx, ridx, env=0 のみ設定する。eidx, ridx はひとつ下(現行)の callinfo と同じ値になる。
+- cipop
+  - 基本的に ciidx を戻すだけ。ただし ci->env がある場合は...
+
+## スタック
+mrb->stack は irep ブロック単位で確保される。
+Ruby メソッド実行中は mrb->stack[0] = R0, mrb->stack[1] = R1 である。 
+ブロックごとに、irep->nregs + 2 が確保される。
+ここで ci->argc < irep->nregs となる場合があることに注意。
+argc より多く余分に確保されたスタック領域は、ローカル変数として使われる。
+
+|offset|count|value|description|
+|------|-----|-----|-----------|
+|argc+1|1|blk|メソッドがブロック付きで呼ばれた場合はそのブロック。そうでなければ nil。|
+|argc|argc|argv[argc-1]|引数。|
+|...|~|...|~|
+|2|~|argv[1]|~|
+|1|~|argv[0]|~|
+|0|1|self|メソッドのレシーバオブジェクト。|
+
+スタックはふつうは mrb->stbase からの配列だが、別途 mrb_malloc で確保される領域がスタックとして使われることもあることに注意。
+つまり mruby の「スタック」は一本ではない。
+
+## REnv : 環境
+include/mruby/proc.h の struc REnv 。
+```C
+ struct REnv {
+   MRB_OBJECT_HEADER;
+   mrb_value *stack;
+   mrb_sym mid;
+   int cioff;
+ };
+```
+- メンバ
+  - stack は...
+  - mid
+  - cioff : 負の値の場合は Callinfo から独立した環境であることを意味する。その場合、stack は stbase 内には無く、別途 mrb_malloc() で確保された領域である。
+  - c (in MRB_OBJECT_HEADER) : 親環境へのポインタ。(struct REnv *)env->c 。
+- uvenv(mrb, up) は OP_GETUPVAR 等で使われる。up+1 個上の環境を得る
+  - mrb->ci->proc->env をたどる。&color(red){mrb->ci->envではない};ことに注意。
+- 現在の ci が ci->env を持つ時に cipop されると、その環境が切り離されるように見える。それ以外に cioff が -1 になるケースは無いようだ。
+
+## Rescue
+rescue ブロックは begin ブロックと同一の irep 内にコンパイルされる。
+
+## Ensure
+ensure ブロックは別 irep としてコンパイルされる。
+したがって ensure 内から同一 begin ブロック内のローカル変数を参照する場合は OP_GETUPVAR/OP_SETUPVAR を使う必要がある。
