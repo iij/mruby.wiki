@@ -7,7 +7,7 @@ OP_EPOP | i | ensure スタックから i 個のクロージャを POP し、実
 OP_EPUSH | I | I を呼ぶクロージャ``RProc``を生成し、ensure スタックに積む。
 OP_GETUPVAR | Ra Rb i | i+1 個上の Callinfo の Rb の値を Ra にロードする。
 OP_LOADSELF | Ra | self を Ra にロードする。
-OP_MOVE | Rn Rm | Rm の値を Rn にコピーする。
+OP_MOVE | Ra Rb | Rb の値を Ra にコピーする。Ra ← Rb 方向のロード。
 OP_ONERR | pc | rescue スタックに pc を積む。
 OP_RESCUE | Rn | 現在の例外``mrb->exc``を Rn にロードし、例外をクリアする。
 OP_SEND | Ra s i | オブジェクト Ra の、シンボル s で表されるメソッドを呼ぶ。引数は Ra 以降の i 個のレジスタである (Ra 自身を含まない)。
