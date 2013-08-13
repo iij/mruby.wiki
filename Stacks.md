@@ -59,10 +59,12 @@ argc より多く余分に確保されたスタック領域は、ローカル変
 - メンバ
   - mid : メソッドのシンボル mrb_sym
   - proc
-  - stackidx >= 0 : 呼び出し元に戻る時に stack を復帰するためのインデックス。caller の mrb->stack - mrb->stbase.
+  - stackidx : 呼び出し元に戻る時に stack を復帰するためのインデックス。呼び出し元における mrb->stack - mrb->stbase。
+    値は常に 0 以上。
   - nregs : 最小2。callee の irep の nregs + 2. callee が cfunc の場合は argc + 2. cfunc はローカル変数領域を必要としないから。
-  - argc : -1 もありえるが、ふつうのメソッド呼び出しの時は -1 はありえない。
-  - acc
+  - argc : 呼び出されたメソッドの引数の数。ただしC言語で実装されたメソッドの場合は -1 になる。
+  - acc : 呼び出し元スタックにおいて、保存しなければならないレジスタの数。Racc が呼び出されたメソッドの self であり、
+    それ以降のレジスタについては「Stack」節を参照のこと。
   - ridx: rescue スタックのインデックス。rescue 付きの begin がある度に OP_ONERR で積まれてゆく。OP_POPERR で戻る。
   - env : 環境。初期値は NULL。
 - cipush
