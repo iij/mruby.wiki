@@ -10,5 +10,5 @@ OP_LOADSELF | Ra | self を Ra にロードする。
 OP_MOVE | Rn Rm | Rm の値を Rn にコピーする。
 OP_ONERR | pc | rescue スタックに pc を積む。
 OP_RESCUE | Rn | 現在の例外``mrb->exc``を Rn にロードし、例外をクリアする。
-OP_SETUPVAR | Rn Rm i | Rn の値を i+1 個上の Callinfo の Rm にストアする。
 OP_SEND | Ra s i | オブジェクト Ra の、シンボル s で表されるメソッドを呼ぶ。引数は Ra 以降の i 個のレジスタである (Ra 自身を含まない)。
+OP_SETUPVAR | Ra Rb i | Ra の値を i+1 個上の Callinfo の Rb にストアする。
