@@ -1,5 +1,3 @@
-# Socket
-
 ## Addrinfo
 - 通常の Ruby オブジェクトにした。@sockaddr を String として持つ。
 - getaddrinfo(3) は socktype を適切に設定せずに service を指定するとエラーを上げる場合がある(NetBSD3)。
