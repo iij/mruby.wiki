@@ -1,5 +1,11 @@
+- mrb_check_convert_type : ``mrb_value mrb_check_convert_type(mrb_state *mrb, mrb_value val, enum mrb_vtype type, const char *tname, const char *method);``
+  - mrb_convert_type とほぼ同じだが例外を上げる代わりに nil を返す。
 - mrb_class_get : ``struct RClass *mrb_class_get(mrb_state *mrb, const char *name)``
   - ``name`` という名前のクラスの struct RClass * を得る。
+- mrb_convert_type : ``mrb_value mrb_convert_type(mrb_state *mrb, mrb_value val, enum mrb_vtype type, const char *tname, const char *method);``
+  - 値 val を type で表される型に変換する。変換できない場合は TypeError 例外を上げる。
+    tname は変換先の型(type)のC文字列表現で例外メッセージの作成に使われる。
+    method は変換に使うメソッド名を指定する(つまり適切なメソッドを選んでよろしく変換してくれるわけではない)。
 - mrb_intern_cstr : ``mrb_sym mrb_intern_cstr(mrb_state *mrb, const char *str)``
   - 文字列 str に対応するシンボルを得る。
 - mrb_method_search : ``struct RProc *mrb_method_search(mrb_state *mrb, struct RClass *c, mrb_sym mid)``
