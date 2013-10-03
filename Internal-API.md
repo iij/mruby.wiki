@@ -13,8 +13,20 @@
 - mrb_method_search_vm : ``struct RProc *mrb_method_search(mrb_state *mrb, struct RClass **cp, mrb_sym mid)``
   - シンボル mid で表される、クラス *cp のメソッドを得る。見つかった場合、そのメソッドを実装しているクラスを *cp に入れて返す。
     メソッドが元の *cp の親クラスなどの別のクラスで定義されている場合に *cp の値が書き変わる。
+
+## String
+- mrb_str_buf_append : ``mrb_value mrb_str_buf_append(mrb_state *mrb, mrb_value str, mrb_value str2);``
+  - mrb_str_buf_new で作成した文字列 str の末尾に文字列 str2 を追加する。
+- mrb_str_buf_cat : ``mrb_value mrb_str_buf_cat(mrb_state *mrb, mrb_value str, const char *ptr, size_t len);``
+  - mrb_str_buf_new で作成した文字列 str の末尾にポインタ ptr から len バイト分のC文字列を追加する。
+- mrb_str_buf_new : ``mrb_value mrb_str_buf_new(mrb_state *mrb, mrb_int capa);``
+  - capa+1 以上のサイズの内部バッファ(RSTRING_PTR)を持つ String を生成する。初期値は空文字列である。
+    現在(2013/10/3)の実装では、返ってきた String の RSTRING_PTR を参照して直接書き換え、その後 mrb_str_resize で
+    長さを設定すればデータ構造に矛盾を来すことなく操作できる。しかし安全のためには mrb_str_buf_cat や mrb_str_buf_append
+    等の API を利用するべきだろう。
 - mrb_str_new : ``mrb_value mrb_str_new(mrb_state *mrb, const char *p, size_t len);``
-  - ポインタ p と長さ len で表される C 言語文字列から Ruby の String を作る。
+  - ポインタ p と長さ len で表される C 言語文字列から Ruby の String を作る。現在の実装では作成された String は
+    shared されていないが、将来にわたってその特性が維持されると考えるのは危険かもしれない。
 - mrb_str_new_cstr : ``mrb_value mrb_str_new_cstr(mrb_state *mrb, const char *p);``
   - C言語文字列から Ruby 文字列を作る。内部的に strlen() を呼ぶため、長さがわかっている場合は mrb_str_new の方が効率が良い。
     NULL を渡すと空の String が作られる。
