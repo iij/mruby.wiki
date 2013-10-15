@@ -22,6 +22,9 @@
 ## TCPSocket
 ``.gethostbyname`` : なぜここにあるんだろう?
 
+## UDPSocket
+- `#send` : 2,3 引数の場合は `BasicSocket#send` で良い。
+
 ## Socket
 ``.getaddrinfo`` : Addrinfo.getaddrinfo の方がまっとうで情報量も多いのでそちらを primitive にする。返り値の第2要素の「ホスト名」はアドレスが返ってきた。。。
 
