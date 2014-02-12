@@ -1,9 +1,12 @@
 ## Features missing
 
- - Operators
-   - `defined?`
-     - Workaround: can be replaced with `const_defined?` etc.
-     - https://github.com/mruby/mruby/issues/1696
+ - `defined?` operator
+   - Workaround: can be replaced with `const_defined?` etc.
+   - https://github.com/mruby/mruby/issues/1696
+ - Bignum
+   - no Bignum class
+   - a Fixnum value cannot be smaller than `MRB_INT_MIN` nor larger than `MRB_INT_MAX`.
+   - Wordaround: none, or use Float if you don't need exact numbers
 
 ## Different behavior
 
