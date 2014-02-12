@@ -7,6 +7,10 @@
    - no Bignum class
    - a Fixnum value cannot be smaller than `MRB_INT_MIN` nor larger than `MRB_INT_MAX`.
    - Wordaround: none, or use Float if you don't need exact numbers
+ - A lot of standard libraries
+   - Wordaround: try mrbgems
+   - There is a list of known mrbgems: https://github.com/mruby/mruby/wiki/Related-Projects
+   - Or managemengt tool written in Ruby: https://github.com/bovi/mgem-list
 
 ## Different behavior
 
