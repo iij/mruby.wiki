@@ -10,3 +10,4 @@
  - Integer#/ always returns a Float value
    - CRuby returns an Integer value (with rounding)
    - Wordaround: appy Float#round or other rounding methods
+   - https://github.com/mruby/mruby/issues/1431
