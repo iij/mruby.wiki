@@ -1,7 +1,7 @@
 ## Features missing
 
  - `defined?` operator
-   - Workaround: can be replaced with `const_defined?` etc.
+   - Workaround: can be replaced with `Module.const_defined?` etc.
    - https://github.com/mruby/mruby/issues/1696
  - Bignum
    - no Bignum class
