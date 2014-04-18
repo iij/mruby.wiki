@@ -18,13 +18,11 @@ GC から呼ばれているタイミングでそんな複雑な処理をして�
   * ファイルの close(2) はあまり失敗しないが、socket の close(2) は失敗しやすい。
 * IO.new の引数であるところの mode を後から得る手段が無い?
   * IO#initialize の中で mode という名前で String を作っているが iv に設定されることなく消えている???
-  * IO#fflush は writable ではない場合に例外を上げる。その挙動を実装したいから。
 
 ## 後で良いもの
 * fptr->pid は iv にできないか?
 * NOFILE は危険。あれば closefrom() を使うなりしたい。
   * が、configure が必要か...
 * file.c は NUL 文字対策の見直しが必要そう。ぱっと見で、mrb_file_size は大丈夫?
-* flock が無くなってる
 * include/.../io.h 消せるのでは?
-* FMODE_READABLE とかは消す
+* FMODE_READABLE とかは消す... pipe の片側とかは readable じゃないから必要か?
