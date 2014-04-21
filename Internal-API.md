@@ -15,10 +15,16 @@
     メソッドが元の *cp の親クラスなどの別のクラスで定義されている場合に *cp の値が書き変わる。
 
 ## String
+### 文字列の結合
 - mrb_str_buf_append : ``mrb_value mrb_str_buf_append(mrb_state *mrb, mrb_value str, mrb_value str2);``
   - mrb_str_buf_new で作成した文字列 str の末尾に文字列 str2 を追加する。
 - mrb_str_buf_cat : ``mrb_value mrb_str_buf_cat(mrb_state *mrb, mrb_value str, const char *ptr, size_t len);``
   - mrb_str_buf_new で作成した文字列 str の末尾にポインタ ptr から len バイト分のC文字列を追加する。
+- mrb_str_concat : ``void mrb_str_concat(mrb_state *mrb, mrb_value self, mrb_value other);``
+  - self の後に other を追加する。mrb_value 二つを結合する場合はこれ。
+
+
+### その他
 - mrb_str_buf_new : ``mrb_value mrb_str_buf_new(mrb_state *mrb, mrb_int capa);``
   - capa+1 以上のサイズの内部バッファ(RSTRING_PTR)を持つ String を生成する。初期値は空文字列である。
     現在(2013/10/3)の実装では、返ってきた String の RSTRING_PTR を参照して直接書き換え、その後 mrb_str_resize で
