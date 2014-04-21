@@ -20,6 +20,12 @@
   - mrb_str_buf_new で作成した文字列 str の末尾に文字列 str2 を追加する。
 - mrb_str_buf_cat : ``mrb_value mrb_str_buf_cat(mrb_state *mrb, mrb_value str, const char *ptr, size_t len);``
   - mrb_str_buf_new で作成した文字列 str の末尾にポインタ ptr から len バイト分のC文字列を追加する。
+- mrb_str_cat : ``mrb_value mrb_str_cat(mrb_state *mrb, mrb_value str, const char *ptr, size_t len);``
+  - 文字列 str の後に ptr からの len バイトを追加する。追加する文字列の長さがわかっているときや NUL 文字を追加する時はこれ。
+- mrb_str_cat_cstr : ``mrb_value mrb_str_cat_cstr(mrb_state *mrb, mrb_value str, const char *ptr);``
+  - 文字列 str の後に C 文字列 ptr を追加する。
+- mrb_str_cat_lit : ``mrb_value mrb_str_cat_lit(mrb_state *mrb, mrb_value str, const char *ptr);``
+  - 文字列 str の後に C 文字列リテラル ptr を追加する。mrb_str_cat_cstr とほぼ一緒だが、ptr がリテラルの場合はこちらを使った方が効率が良い。
 - mrb_str_concat : ``void mrb_str_concat(mrb_state *mrb, mrb_value self, mrb_value other);``
   - self の後に other を追加する。mrb_value 二つを結合する場合はこれ。
 
