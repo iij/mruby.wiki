@@ -19,7 +19,7 @@
 - mrb_str_buf_append : ``mrb_value mrb_str_buf_append(mrb_state *mrb, mrb_value str, mrb_value str2);``
   - mrb_str_buf_new で作成した文字列 str の末尾に文字列 str2 を追加する。
 - mrb_str_buf_cat : ``mrb_value mrb_str_buf_cat(mrb_state *mrb, mrb_value str, const char *ptr, size_t len);``
-  - mrb_str_buf_new で作成した文字列 str の末尾にポインタ ptr から len バイト分のC文字列を追加する。
+  - 代わりに mrb_str_cat を使うべき。len == 0 や (mrb_int)len < 0 の振舞が少し異なるのみ。
 - mrb_str_cat : ``mrb_value mrb_str_cat(mrb_state *mrb, mrb_value str, const char *ptr, size_t len);``
   - 文字列 str の後に ptr からの len バイトを追加する。追加する文字列の長さがわかっているときや NUL 文字を追加する時はこれ。
 - mrb_str_cat_cstr : ``mrb_value mrb_str_cat_cstr(mrb_state *mrb, mrb_value str, const char *ptr);``
