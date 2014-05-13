@@ -14,3 +14,4 @@ OP_RESCUE | Rn | 現在の例外``mrb->exc``を Rn にロードし、例外を�
 OP_SEND | Ra s i | オブジェクト Ra の、シンボル s で表されるメソッドを呼ぶ。引数は Ra 以降の i 個のレジスタである (Ra 自身を含まない)。
 OP_SETUPVAR | Ra Rb i | Ra の値を i+1 個上の Callinfo の Rb にストアする。
 OP_STRING | Ra i | 現在の irep の pool の i 番目の文字列を `mrb_str_dup` した String オブジェクトを Ra にロードする。
+OP_TCLASS | Ra | 現在の `target_class` (うまい定義がわからないが、その場のスコープにおいて def した時のターゲット) を Ra にストアする。
