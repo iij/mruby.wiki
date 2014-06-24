@@ -5,9 +5,9 @@ MRI's Special Variables:
 |global|read/write| $" $, $/ $: $DEBUG $-i $VERBOSE $-v $-w $. $0 $> $\ $stderr $stdin |
 |global|read-only | $$ $* $-W $-a $-l $-p $< $FILENAME |
 |thread|read/write| $@ $SAFE |
-|thread|read-only | $? |
+|thread|read-only | $! $? |
 |local/thread|read/write | $_ |
-|local/thread|read-only  | $! $& $' $+ $1 $` $~ |
+|local/thread|read-only  | $& $' $+ $1 $` $~ |
 ($KCODE and $= are deprecated)
 
 - Grouping by Module
