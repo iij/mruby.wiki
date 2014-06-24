@@ -2,7 +2,7 @@
 - http://m.ruby.iijgio.com
 
 ## 拡張モジュール
-- [[Dir]], [[Errno]], [[ipaddr]], [[require]], [[TLS]]
+- [[Dir]], [[Errno]], [[ipaddr]], [[require]]
 - [[Extensions to be merged]]
 
 ## 開発参考情報
