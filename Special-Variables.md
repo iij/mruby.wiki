@@ -1,5 +1,12 @@
 MRI's Special Variables:
 
+- list of all special variables
+  - $! $" $$ $& $' $* $+ $, $/ $; $: $-W $-a $DEBUG $-i $-l $-p
+    $VERBOSE $-v $-w $. $0 $1 $< $= $> $? $@ $FILENAME $SAFE $\
+    $_$` $stderr $stdin $~
+
+- Grouping by scope / accessibility
+
 |scope|access||
 |:---:|:----:|---|
 |global|read/write| $" $, $/ $: $DEBUG $-i $VERBOSE $-v $-w $. $0 $> $\ $stderr $stdin |
@@ -31,6 +38,22 @@ MRI's Special Variables:
   - $DEBUG = $-d
   - $0 = $PROGRAM_NAME
   - $> = $stdout
+
+- Implementation
+  - $! : mrb_obj_value(mrb->exc)
+  - $$ : return Process.pid
+  - $& : $~[0]
+  - $' : $~.post_match
+  - $* : return ARGV
+  - $+ : $~.[-1]
+  - $0 : mrb_str_new...(..., ARGV[0] or getprogname())
+  - $1 : $~[1]
+  - (same as normal variables) : $" $, $/ $; $: $.
+  - (won't support but implementation should be trivial) :
+    $-W $-a $DEBUG $-i $-l $-p $VERBOSE $-v $-w
+
+1 $< $= $> $? $@ $FILENAME $SAFE $\
+    $_$` $stderr $stdin $~
 
 ## Global Variables
 
