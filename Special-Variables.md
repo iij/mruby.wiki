@@ -58,3 +58,6 @@ MRI's Special Variables:
 ## Global Variables
 
 - stored in `(struct iv_tbl *)mrb->globals`
+
+# Reference
+- Special Variables in MRI 2.1.0 (in Japanese): http://docs.ruby-lang.org/ja/2.1.0/class/Kernel.html#V_--21
