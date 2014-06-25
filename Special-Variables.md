@@ -48,12 +48,15 @@ MRI's Special Variables:
   - $+ : $~.[-1]
   - $0 : mrb_str_new...(..., ARGV[0] or getprogname())
   - $1 : $~[1]
-  - (same as normal variables) : $" $, $/ $; $: $.
-  - (won't support but implementation should be trivial) :
-    $-W $-a $DEBUG $-i $-l $-p $VERBOSE $-v $-w
-
-1 $< $= $> $? $@ $FILENAME $SAFE $\
-    $_$` $stderr $stdin $~
+  - $< : ...?
+  - $? : can be a module variable of Process
+  - $@ : ...?
+  - $_ : **set by Kernel.gets or Kernel.readline**
+  - $` : $~.pre_match
+  - $~ : **set by Regexp....**
+  - (same as a global variable) : $" $, $/ $; $: $. $> $stderr $stdin
+  - (won't support but implementation should be trivial):
+    $-W $-a $DEBUG $-i $-l $-p $VERBOSE $-v $-w $FILENAME $SAFE $\
 
 ## Global Variables
 
