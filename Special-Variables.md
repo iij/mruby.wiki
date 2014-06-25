@@ -51,7 +51,7 @@ MRI's Special Variables:
   - $< : ...?
   - $? : can be a module variable of Process
   - $@ : ...?
-  - $_ : **set by Kernel.gets or Kernel.readline**
+  - $_ : **set by IO#gets, IO#readline, Kernel.gets and Kernel.readline**
   - $` : $~.pre_match
   - $~ : **set by Regexp....**
   - (same as a global variable) : $" $, $/ $; $: $. $> $stderr $stdin
