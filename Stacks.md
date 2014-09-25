@@ -72,24 +72,6 @@ argc より多く余分に確保されたスタック領域は、ローカル変
 - cipop
   - 基本的に ciidx を戻すだけ。ただし ci->env がある場合は...
 
-## REnv : 環境
-include/mruby/proc.h の struc REnv 。
-```C
- struct REnv {
-   MRB_OBJECT_HEADER;
-   mrb_value *stack;
-   mrb_sym mid;
-   int cioff;
- };
-```
-- メンバ
-  - stack は...
-  - mid
-  - cioff : 負の値の場合は Callinfo から独立した環境であることを意味する。その場合、stack は stbase 内には無く、別途 mrb_malloc() で確保された領域である。
-  - c (in MRB_OBJECT_HEADER) : 親環境へのポインタ。(struct REnv *)env->c 。
-- uvenv(mrb, up) は OP_GETUPVAR 等で使われる。up+1 個上の環境を得る
-  - mrb->ci->proc->env をたどる。**`mrb->ci->env`ではない** ことに注意。
-- 現在の ci が ci->env を持つ時に cipop されると、その環境が切り離されるように見える。それ以外に cioff が -1 になるケースは無いようだ。
 
 ## Rescue
 rescue ブロックは begin ブロックと同一の irep 内にコンパイルされる。
