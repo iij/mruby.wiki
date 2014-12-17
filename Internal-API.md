@@ -45,3 +45,6 @@
 - mrb_str_new_static : ``mrb_value mrb_str_new_static(mrb_state *mrb, const char *p, size_t len);``
   - mrb_str_new とほぼ同じだが、mrb_str_new と異なり p で示されるC言語文字列のコピーをつくらず、直接参照する。
     特殊な String となるため基本的に使わない方が無難。Symbol の実装で利用されている。
+- mrb_str_strlen : ``mrb_int mrb_str_strlen(mrb_state *mrb, struct RString *s);``
+  - s の長さを返す。ただし、同時にバイト列をなめ、NUL 文字が含まれていれば例外を上げる。
+    なお、RSTRING_PTR が NULL の場合は単に 0 を返す。
